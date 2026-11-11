@@ -1,0 +1,1154 @@
+Les références nutritionnelles en vitamines et minéraux
+
+Sommaire
+Article
+21/02/2025
+Alimentation et nutrition humaine
+Le terme général « référence nutritionnelle » regroupe un ensemble de valeurs d’apports alimentaires en nutriments qui varient en fonction de l'âge et du sexe mais aussi en fonction du niveau d'activité physique, de l'état physiologique (comme la grossesse par exemple) ou encore des habitudes alimentaires. Ces références nutritionnelles sont utiles aux professionnels de santé et notamment aux spécialistes de la nutrition et de la diététique pour élaborer un régime alimentaire varié et équilibré couvrant les besoins de différents groupes de population : nourrissons, enfants, adolescents, adultes, femmes enceintes et allaitantes, personnes âgées) en bonne santé, sans conduire à des excès d’apports. Dans cet article, vous trouverez une description synthétique des fonctions, des sources alimentaires et des références nutritionnelles disponibles pour l’ensemble des vitamines et minéraux.
+Définition des différents types de références nutritionnelles :
+Besoin Nutritionnel moyen (BNM)
+Le BNM est le besoin moyen au sein de la population, tel qu’estimé à partir de données individuelles d’apport en relation avec un critère d’adéquation nutritionnelle lors d’études expérimentales.
+Les critères d’adéquation nutritionnelle utilisés sont souvent des critères de bilan en nutriment, ou de renouvellement métabolique, de modification de l’état des réserves, ou des marqueurs des fonctions associées au nutriment lors d’études de déplétion-réplétion. Dans certaines situations physiologiques comme la croissance ou la grossesse, le besoin peut être calculé par la méthode factorielle sur la base des critères précédemment décrits et en tenant compte de composantes supplémentaires liées à ces situations.
+Référence Nutritionnelle pour la population (RNP)
+La RNP est l’apport qui couvre en théorie le besoin de presque toute la population considérée (97,5 % dans la plupart des cas), tel qu’estimé à partir des données expérimentales.
+La RNP est calculée à partir de l’estimation des paramètres de la distribution du besoin. Le plus souvent, on considère que la distribution du besoin dans la population suit une loi normale. La RNP est estimée à partir du BNM auquel on ajoute deux écart-types, pour déterminer ainsi l’apport qui couvre le besoin de 97,5 % de la population. L’écart-type étant le plus souvent estimé à 15 % du BNM, la RNP équivaut alors à 1,3 fois le BNM.
+Cette définition correspond à celle du terme « apport nutritionnel conseillé » (ANC), qui n’a plus cours aujourd’hui et qui était également utilisé par extension pour l’apport satisfaisant (AS).
+Apport satisfaisant (AS)
+L’AS est défini comme l’apport moyen d’une population ou d’un sous-groupe pour lequel le statut nutritionnel est jugé satisfaisant. L’AS est la référence nutritionnelle retenue dès lors que :
+le BNM et donc la RNP ne peuvent pas être estimés, faute de données suffisantes ;
+la valeur de RNP peut être estimée mais n’est pas jugée satisfaisante. Lorsque des études d’observations de population à long terme montrent des effets sur la santé, comme par exemple la prévention de maladie, elles peuvent être prise en compte pour définir un AS..
+Les données utilisées pour estimer le statut nutritionnel sont souvent obtenues par des études d’observation mais proviennent parfois d’études expérimentales.
+Limite supérieure de sécurité (LSS)
+La LSS est définie comme l'apport journalier chronique maximal d'une vitamine ou d’un minéral considéré comme peu susceptible de présenter un risque d'effets indésirables sur la santé de toute la population.
+Les vitamines
+Vitamine A
+Le terme vitamine A regroupe le rétinol libre et estérifié présent dans l’alimentation, ses métabolites produits dans l’organisme et responsables de son activité biologique (rétinal et acides rétinoïques) ainsi que les caroténoïdes provitaminiques (β-carotène, α-carotène et β-cryptoxanthine).
+Le caractère indispensable de la vitamine A tient au rôle des acides rétinoïques dans la régulation de l’expression du génome, le fonctionnement du système immunitaire et la différenciation des épithéliums muqueux (notamment l’épithélium oculaire) ainsi qu’à l’épithélium rétinien dans la vision crépusculaire. La déficience en vitamine A se manifeste notamment par des retards de croissance intra-utérine et post-natale ainsi que des malformations congénitales, une perte de la vision crépusculaire et une sécheresse de la conjonctive oculaire.
+Seuls les produits animaux (comme l’huile de poisson, le beurre, le foie, etc.) contiennent du rétinol. Les produits végétaux (comme la carotte, la patate douce jaune ou orange, le melon, le potiron, la mangue, les légumes à feuilles vertes, etc.) apportent quant à eux des caroténoïdes pro-vitaminiques.
+Les principales
+sources alimentaires
+de retinol sont les abats, le jaune d’œuf et le beurre. Les principales sources alimentaires de β-carotène sont les légumes (carottes, pommes de terre douces, légumes à feuilles vertes) et les fruits (mangues, melons).
+Références nutritionnelles actualisées pour la vitamine A (μg équivalent rétinol/j)
+Groupes de population
+BNM
+RNP
+AS
+LSS
+Nourrissons de moins de 6 mois
+350
+Nourrissons de 6 mois et plus
+190
+250
+Enfants de 1 à 3 ans
+205
+250
+800
+Enfants de 4 à 6 ans
+245
+300
+1100
+Enfants de 7 à 10 ans
+320
+400
+1500
+Adolescents de 11 à 14 ans
+480
+600
+2000
+Adolescents de 15 à 17 ans
+580
+750
+2600
+Adolescentes de 15 à 17 ans
+490
+650
+2600
+Hommes de 18 ans et plus
+580
+750
+3000
+Femmes de 18 ans et plus
+490
+650
+3000
+Femmes enceintes
+540
+700
+3000
+Femmes allaitantes
+1020
+1300
+3000
+Vitamine B1
+La vitamine B1, parfois aussi appelée thiamine, est impliquée principalement dans le métabolisme des glucides. Le besoin en vitamine B1 est donc dépendant de l’apport en glucides et, ainsi, il est préférable d’exprimer les références nutritionnelles en mg par mégajoule (mg/MJ) d’énergie consommées plutôt qu’en mg/j.
+La déficience en vitamine B1 se manifeste généralement au travers des symptômes variés tels que des lésions sur un ou plusieurs nerfs ou des symptômes d’insuffisance cardiaque. Elle peut conduire à l’apparition du béribéri, avec des manifestations neurologiques et cardiaques. La carence en vitamine B1 n’est pas toujours due à une insuffisance d’apport alimentaire, elle peut aussi être associée à l’alcoolisme ou à une malabsorption intestinale.
+Les principales
+sources alimentaires
+de vitamine B1 sont les produits céréaliers complets, la viande, particulièrement le porc, et les oléagineux.
+Références nutritionnelles actualisées pour la vitamine B1 (mg/MJ d’énergie consommée)
+Groupes de population
+BNM
+RNP
+AS
+Nourrissons de moins de 6 mois
+0,2 mg/j
+Nourrissons de 6 mois et plus
+0,072 mg/MJ
+0,1 mg/MJ
+Enfants de 1 à 3 ans
+0,072 mg/MJ
+0,1 mg/MJ
+Enfants de 4 à 10 ans
+0,072 mg/MJ
+0,1 mg/MJ
+Adolescents de 11 à 17 ans
+0,072 mg/MJ
+0,1 mg/MJ
+Hommes et femmes de 18 ans et plus
+0,072 mg/MJ
+0,1 mg/MJ
+Femmes enceintes ou allaitantes
+0,072 mg/MJ
+0,1 mg/MJ
+Vitamine B2
+La vitamine B2 (ou riboflavine) est une vitamine hydrosoluble stable à la chaleur mais sensible à la lumière. La vitamine B2 intervient dans le métabolisme énergétique.
+Les cas de déficiences sont rares et les symptômes sont aspécifiques. Les signes peuvent notamment être cutanéomuqueux (ex. dermite séborrhéique, chéléite, etc.) ou oculaires (ex. sécheresse).
+Les principales
+sources alimentaires
+de vitamine B2 sont le foie, les produits laitiers (fromages, lait et yaourts) et les œufs.
+Références nutritionnelles actualisées pour la vitamine B2 (mg/j)
+Groupes de population
+BNM
+RNP
+AS
+Nourrissons de moins de 6 mois
+0,3
+Nourrissons de 6 mois et plus
+0,4
+Enfants de 1 à 3 ans
+0,5
+0,6
+Enfants de 4 à 6 ans
+0,6
+0,7
+Enfants de 7 à 10 ans
+0,8
+1,0
+Adolescents de 11 à 14 ans
+1,1
+1,4
+Adolescents de 15 à 17 ans
+1,4
+1,6
+Hommes et femmes de 18 ans et plus
+1,3
+1,6
+Femmes enceintes
+1,5
+1,9
+Femmes allaitantes
+1,7
+2,0
+Vitamine B3
+La vitamine B3, parfois aussi appelée niacine, est une vitamine hydrosoluble intervenant, comme cofacteur d’oxydoréduction, dans le métabolisme du glucose, des acides aminés et des acides gras.
+Du fait du rôle de la vitamine B3 dans le métabolisme énergétique, les besoins et recommandations sont fréquemment exprimés en milligramme EN/MJ (équivalent niacine par mégajoule).
+Une déficience en vitamine B3 peut entraîner sur le long terme le développement de la pellagre dont les symptômes les plus communs sont la dermatite photosensible, des lésions cutanées, des vomissements, des épisodes de diarrhée, la dépression et la démence.
+Les principales
+sources alimentaires
+de vitamine B3 sont le foie, les viandes, les poissons, les produits de la mer et les céréales complètes.
+Références nutritionnelles actualisées pour la vitamine B3 (mg EN/MJ)
+Groupes de population
+BNM
+RNP
+AS
+LSS
+Acide nicotinique
+LSS
+Nicotinamide
+Nourrissons de moins de 6 mois
+2
+Nourrissons de 6 mois et plus
+1,3
+1,6
+Enfants de 1 à 3 ans
+1,3
+1,6
+2
+150
+Enfants de 4 à 6 ans
+1,3
+1,6
+3
+220
+Enfants de 7 à 10 ans
+1,3
+1,6
+4
+350
+Adolescents de 11 à 14 ans
+1,3
+1,6
+6
+500
+Adolescents de 15 à 17 ans
+1,3
+1,6
+8
+700
+Hommes et femmes de 18 ans et plus
+1,3
+1,6
+10
+900
+Femmes enceintes ou allaitantes
+1,3
+1,6
+Vitamine B5
+La vitamine B5 (ou acide pantothénique) joue un rôle structurel essentiel pour la synthèse de la coenzyme A. Elle est également nécessaire à la synthèse des protéines porteuses d’acyle et de plusieurs synthases. Elle est ainsi indispensable à la synthèse et au métabolisme des glucides, des acides aminés et des acides gras.
+La déficience en vitamine B5 est rare. Les signes de déficience observés chez des sujets recevant des régimes dépourvus en acide pantothénique incluent des changements d’humeur, des troubles du sommeil, des désordres neurologiques, cardiaques et gastro-intestinaux.
+L’acide pantothénique est ubiquitaire dans l’alimentation. Les principales
+sources alimentaires
+de vitamine B5 sont la viande, le pain, le lait et les produits laitiers.
+Références nutritionnelles actualisées pour la vitamine B5 (mg/j)
+Groupes de population
+AS
+Nourrissons de moins de 6 mois
+2
+Nourrissons de 6 mois et plus
+3
+Enfants de 1 à 3 ans
+4
+Enfants de 4 à 6 ans
+4,5
+Enfants de 7 à 10 ans
+5
+Adolescents de 11 à 14 ans
+6
+Adolescents de 15 à 17 ans
+6
+Adolescentes de 15 à 17 ans
+5
+Hommes de 18 ans et plus
+6
+Femmes de 18 ans et plus
+5
+Femmes enceintes
+5
+Femmes allaitantes
+7
+Vitamine B6
+La vitamine B6 est impliquée dans le métabolisme des acides aminés et la synthèse des neurotransmetteurs.
+Une déficience en vitamine B6 entraîne l’apparition d’une anémie microcytaire hypochrome, de convulsions liées à un déficit de la synthèse d’acide gama-isobutyrique et des symptômes cutanés (eczéma, dermatite seborrhéique).
+Les principales
+sources alimentaires
+de vitamine B6 sont d’origine végétale (céréales sous toutes leurs formes, légumes amylacés, produits dérivés du soja, fruits autres qu’agrumes) et animale (foie de bœuf, de veau, de porc et de volailles, poisson).
+Références nutritionnelles actualisées pour la vitamine B6 (mg/j)
+Groupes de population
+BNM
+RNP
+AS
+LSS*
+Nourrissons jusqu'à 6 mois
+0,1
+2,2
+Nourrissons de plus de 6 mois
+0,3
+2,5
+Enfants de 1 à 3 ans
+0,5
+0,6
+3,2
+Enfants de 4 à 6 ans
+0,6
+0,7
+4,5
+Enfants de 7 à 10 ans
+0,9
+1,0
+6,1
+Adolescents de 11 à 14 ans
+1,2
+1,4
+8,6
+Adolescents de 15 à 17 ans
+1,5
+1,7
+10,7
+Adolescentes de 15 à 17 ans
+1,3
+1,6
+10,7
+Hommes de 18 ans et plus
+1,5
+1,7
+12
+Femmes de 18 ans et plus
+1,3
+1,6
+12
+Femmes enceintes
+1,5
+1,8
+12
+Femmes allaitantes
+1,4
+1,7
+12
+*Valeurs issues de l'avis de l'Efsa de 2023
+Vitamine B8
+La vitamine B8, parfois appelée biotine, est un cofacteur de plusieurs carboxylases impliquées dans la synthèse des acides gras, la néoglucogenèse et le catabolisme des acides aminés à chaîne ramifiée.
+L’Homme ne peut pas synthétiser la biotine. En revanche, le microbiote intestinal en produit de larges quantités sans que l’on sache si cette synthèse peut contribuer à couvrir les besoins en vitamine B8.
+La déficience en vitamine B8 est rare et se caractérise par des dermatites, une perte de cheveux, des conjonctivites, une ataxie et un retard de développement chez l’enfant.
+La table de composition des aliments du Ciqual ne dispose pas des teneurs en vitamine B8 des aliments. Cependant, les principales sources alimentaires rapportées par l’Efsa sont le foie, les œufs cuits, les champignons et certains fromages, tandis que des quantités plus faibles sont retrouvées dans la viande maigre, les fruits, céréales et pain.
+Références nutritionnelles actualisées pour la vitamine B8 (µg/j)
+Groupes de population
+AS
+Nourrissons de moins de 6 mois
+4
+Nourrissons de 6 mois et plus
+6
+Enfants de 1 à 3 ans
+20
+Enfants de 4 à 6 ans
+25
+Enfants de 7 à 10 ans
+25
+Adolescents de 11 à 14 ans
+35
+Adolescents de 15 à 17 ans
+35
+Hommes et femmes de 18 ans et plus
+40
+Femmes enceintes
+40
+Femmes allaitantes
+45
+Vitamine B9
+La vitamine B9 est un terme général regroupant les folates naturellement présents dans l’alimentation, et l’acide folique, qui est la forme synthétique présente dans les aliments enrichis et les compléments alimentaires. L’acide folique est plus stable que les folates et il présente une meilleure biodisponibilité. Pour tenir compte de cette différence de biodisponibilité, la notion d’équivalents folates alimentaires (EFA) est utilisée.
+La vitamine B9 intervient dans le métabolisme des acides aminés et la division cellulaire. Ainsi, la déficience en folates se manifeste d’abord dans les tissus à renouvellement rapide comme les cellules sanguines. De ce fait, la conséquence première d’une déficience en vitamine B9 est l’anémie mégaloblastique, c’est-à-dire la production de globules rouges anormalement grands avec des noyaux peu différenciés.
+La vitamine B9 est également impliquée dans la prévention des anomalies de fermeture de tube neural. Il s’agit d’un ensemble de malformations congénitales qui résultent d’une fermeture incomplète du tube neural pendant les premières étapes de l’embryogénèse. Bien que les femmes concernées par ces anomalies embryonnaires aient le plus souvent des apports normaux en vitamine B9, leurs concentrations en vitamine B9 dans le sérum et les globules rouges sont faibles. Une supplémentation en acide folique pendant la période préconceptionelle joue un rôle protecteur bien établi, ce qui a donné lieu à de nombreuses recommandations.
+Les principales
+sources alimentaire
+s de vitamine B9 sont les légumineuses, les légumes à feuilles et le foie. La levure de bière et le germe de blé sont également sources de folates.
+Références nutritionnelles actualisées pour la vitamine B9 (µg EFA/j)
+Groupes de population
+BNM
+RNP
+AS
+LSS
+acide folique
+Nourrissons de moins de 6 mois
+65
+Nourrissons de 6 mois et plus
+80
+Enfants de 1 à 3 ans
+90
+120
+200
+Enfants de 4 à 6 ans
+110
+140
+300
+Enfants de 7 à 10 ans
+160
+200
+400
+Adolescents de 11 à 14 ans
+210
+270
+600
+Adolescents de 15 à 17 ans
+250
+330
+800
+Hommes et femmes de 18 ans et plus
+250
+330
+1000
+Femmes susceptibles de devenir enceintes et femmes enceintes
+600*
+1000
+Femmes allaitantes
+380
+500
+1000
+*Valeur possiblement surestimée pour le 2e et le 3e trimestre de grossesse mais en deçà de la LSS
+Vitamine B12
+La vitamine B12, aussi appelée cobalamine, désigne un ensemble de molécules hydrosolubles à base de cobalt, impliquées dans le métabolisme du propionate et de la vitamine B9. De ce fait, il existe une interaction entre le métabolisme de la vitamine B9 et celui de la vitamine B12.
+Comme pour la vitamine B9, une carence en vitamine B12 s’exprime le plus souvent par une anémie mégaloblastique. Elle s’accompagne de symptômes liés à une altération du transport de l’oxygène, tels que la fatigue ou la dyspnée. Une déficience en vitamine B12 peut également entraîner des atteintes neurologiques avec une démyélinisation progressive au niveau du cerveau et de la moelle épinière, qui s’accompagne de troubles moteurs et de la sensibilité. Ces atteintes peuvent être également associées à des dysfonctions neuronales à l’origine de certains troubles mentaux : irritabilité, troubles de la mémoire et de l’humeur. Les manifestations neurologiques régressent en réponse à la vitamine B12 mais le plus souvent des séquelles persistent.
+La vitamine B12 est synthétisée par les micro-organismes, essentiellement les bactéries et archées, notamment celles présentes dans le rumen. Les principales
+sources alimentaires
+de vitamine B12 sont les abats (notamment le foie), les poissons, les œufs, la viande, le lait et autres produits laitiers. La déficience en vitamine B12 est donc particulièrement fréquente chez les végétaliens.
+Références nutritionnelles actualisées pour la vitamine B12 (µg/j)
+Groupes de population
+AS
+Nourrissons de moins de 6 mois
+0,4
+Nourrissons de 6 mois et plus
+1,5
+Enfants de 1 à 3 ans
+1,5
+Enfants de 4 à 10 ans
+1,5
+Adolescents de 11 à 17 ans
+2,5
+Hommes et femmes de 18 ans et plus
+4
+Femmes enceintes
+4,5
+Femmes allaitantes
+5
+Vitamine C
+La vitamine C (ou acide ascorbique) a un rôle de coenzyme dans le fonctionnement d’un nombre limité d’enzymes de la famille des oxygénases, impliquées notamment dans la synthèse de carnitine, de catécholamine et dans l’hydroxylation de la proline au sein du collagène. Ce dernier rôle explique les symptômes touchant le tissu conjonctif observés lors d’une carence conduisant à l’apparition du scorbut. Par ailleurs, la vitamine C est un agent réducteur intervenant dans les défenses antioxydantes comme piégeur d’espèces réactives de l’oxygène et de l’azote. La vitamine C est aussi connue pour favoriser l’absorption du fer non-héminique.
+Les principales
+sources alimentaires
+de vitamine C sont les fruits (tels que les cassis et les agrumes) et les légumes (en particulier le persil et le poivron rouge).
+Références nutritionnelles actualisées pour la vitamine C (mg/j)
+Groupes de population
+BNM
+RNP
+AS
+Nourrissons de moins de 6 mois
+20
+Nourrissons de 6 mois et plus
+20
+Enfants de 1 à 3 ans
+15
+20
+Enfants de 4 à 6 ans
+25
+30
+Enfants de 7 à 10 ans
+40
+45
+Adolescents de 11 à 14 ans
+60
+70
+Adolescents de 15 à 17 ans
+85
+100
+Hommes et femmes de 18 ans et plus
+90
+110
+Femmes enceintes
+100
+120
+Femmes allaitantes
+140
+170
+Vitamine D
+La
+vitamine D
+est une vitamine liposoluble. Elle participe au maintien de l’homéostasie du calcium et du phosphore, et à la minéralisation des tissus minéralisés (os, cartilage et dents) pendant et après la croissance.
+Les symptômes d'une carence en vitamine D se manifestent par le rachitisme chez les enfants et l'ostéomalacie (décalcification osseuse) chez les adultes, qui sont dus à une altération de la minéralisation des os du fait d’une absorption réduite du calcium et du phosphore alimentaires. Une déficience en vitamine D conduit à une diminution de la densité minérale osseuse et prédispose les sujets âgés, en particulier les femmes ménopausées, à l'ostéoporose qui peut exposer à un risque accru de fracture.
+Chez l’Homme, la vitamine D est aussi synthétisée de façon endogène par les cellules profondes de l’épiderme à partir du cholestérol sous l’action directe du rayonnement ultraviolet (UV-B). Cette synthèse dépend de nombreux facteurs, notamment de la latitude du lieu de vie, de la saison, de l’âge, de la pigmentation de la peau, des vêtements portés et de l’utilisation de crème solaire.
+Les principales
+sources alimentaires
+de vitamine D sont les poissons gras, l’huile de foie de morue (dont les concentrations en vitamine D sont particulièrement élevées) et le jaune d’œuf.
+Références nutritionnelles actualisées pour la vitamine D (µg/j)
+Groupes de population
+AS
+LSS*
+Nourrissons jusqu'à 6 mois
+10
+25
+Nourrissons de plus de 6 mois
+10
+35
+Enfants de 1 à 3 ans
+15
+50
+Enfants de 4 à 10 ans
+15
+50
+Adolescents de 11 à 17 ans
+15
+100
+Hommes et femmes de 18 ans et plus
+15
+100
+Femmes enceintes ou allaitantes
+15
+100
+*Valeurs issues de l'avis de l'Efsa de 2018
+Vitamine E
+La vitamine E est le terme commun pour quatre tocophérols (alpha, bêta, delta et gamma) et quatre tocotrienols (alpha, bêta, delta et gamma) qui possèdent des activités antioxydantes différentes. Sa principale propriété est sa fonction antioxydante, permettant, notamment du fait de sa lipophilie, de limiter la peroxydation lipidique. Son pouvoir antioxydant dépend d’effets synergiques et complémentaires avec d’autres antioxydants à la fois d’origine endogène et exogène tels que la vitamine C ou les caroténoïdes.
+La carence en vitamine E entraîne des symptômes neurologiques incluant l’ataxie. Elle est observée chez les patients souffrant de maladie cholestatique du foie, de dénutrition sévère, de troubles de l’absorption des lipides et de mucoviscidose.
+Les principales
+sources alimentaires
+de vitamine E sont certaines huiles végétales, l’huile de foie morue et certains fruits à coque.
+Références nutritionnelles actualisées pour la vitamine E (mg/j)
+Groupes de population
+AS
+LSS*
+Nourrissons de 4 à 6 mois
+4
+50
+Nourrissons de plus de 6 mois
+5
+60
+Enfants de 1 à 3 ans
+7
+100
+Enfants de 4 à 6 ans
+7
+120
+Enfants de 7 à 10 ans
+9
+160
+Adolescents de 11 à 14 ans
+10
+220
+Adolescents de 15 à 17 ans
+10
+260
+Adolescentes de 15 à 17 ans
+8
+260
+Hommes de 18 ans et plus
+10
+300
+Femmes de 18 ans et plus
+9
+300
+Femmes enceintes
+9
+300
+Femmes allaitantes
+9
+300
+*Valeurs issues de l'avis de l'Efsa de 2024
+Vitamine K
+La vitamine K regroupe la phylloquinone (vitamine K1), les ménaquinones (vitamine K2) et la ménadione synthétique (vitamine K3). La phylloquinone et les ménaquinones sont des composés liposolubles. La vitamine K intervient ainsi dans l’activation de protéines ayant notamment un rôle dans la coagulation sanguine (vitamine K1) et le métabolisme osseux (vitamine K2). En effet, la déficience en vitamine K1 entraîne des troubles de la coagulation dus à une baisse de l’activité des protéines procoagulantes et une augmentation du temps de Quick (temps de coagulation provoquée). Dans les os, une déficience en vitamine K2 entraîne la sécrétion d’espèces d’ostéocalcine insuffisamment carboxylées.
+Les cas de déficience alimentaire sont rares mais peuvent induire des troubles de l’absorption des lipides. De plus, des apports élevés en α-tocophérol chez des individus ayant un faible statut en vitamine K peuvent causer des troubles de la coagulation.
+D’après les données du Ciqual, la vitamine K1 se retrouve principalement dans les légumes à feuilles vert foncé (herbes aromatiques, chou frisé, épinards, salades et crucifères) et certaines huiles végétales. Les ménaquinones (vitamine K2) sont synthétisées par les bactéries et se retrouvent principalement dans les produits d’origine animale (foie, viande de bœuf et volailles, jaune d’œuf et produits laitiers fermentés) et les produits fermentés. Cependant, il y a peu d’information sur les types et la teneur en ménaquinones (vitamine K2) et son absorption intestinale des aliments.
+Références nutritionnelles actualisées pour la vitamine K1 (µg/j)
+Groupes de population
+AS
+Nourrissons de moins de 6 mois
+5
+Nourrissons de 6 mois et plus
+10
+Enfants de 1 à 3 ans
+29
+Enfants de 4 à 6 ans
+42
+Enfants de 7 à 10 ans
+45
+Adolescents de 11 à 14 ans
+45
+Adolescents de 15 à 17 ans
+45
+Hommes et femmes de 18 ans et plus
+79
+Femmes enceintes
+79
+Femmes allaitantes
+79
+Choline
+La choline est impliquée dans le métabolisme, le transport des lipides et du cholestérol et la synthèse de neurotransmetteurs. Elle est constitutive de certains phospholipides jouant un rôle important dans la structure et la fonction des membranes cellulaires.
+La choline peut être synthétisée par l’organisme mais cette synthèse est insuffisante, ce qui rend l’apport en choline par l’alimentation indispensable. Un apport insuffisant en choline peut favoriser des dommages hépatiques et musculaires.
+La table Ciqual ne renseigne pas les teneurs en choline. Les principales sources alimentaires connues sont les œufs, la viande et le poisson.
+Références nutritionnelles actualisées pour la choline (mg/j)
+Groupes de population
+AS
+Nourrissons de moins de 6 mois
+130
+Nourrissons de 6 mois et plus
+160
+Enfants de 1 à 3 ans
+140
+Enfants de 4 à 6 ans
+170
+Enfants de 7 à 10 ans
+250
+Adolescents de 11 à 14 ans
+340
+Adolescents de 15 à 17 ans
+400
+Hommes et femmes de 18 ans et plus
+400
+Femmes enceintes
+480
+Femmes allaitantes
+520
+Les minéraux
+Calcium
+Le calcium est le minéral le plus abondant de l’organisme - 1 à 2 % du poids corporel - et se trouve principalement dans le squelette qui contient 99 % du calcium corporel. Le calcium joue un rôle clé dans la minéralisation et la structure du squelette. Il est nécessaire à de nombreuses fonctions biologiques telles que l’excitabilité neuromusculaire, la coagulation sanguine, la perméabilité membranaire, la libération d’hormones, l’activation d’enzymes et la signalisation cellulaire. La calcémie est finement régulée en lien avec les réserves osseuses. La régulation du métabolisme calcique est caractérisée par un contrôle de l’absorption intestinale et de l’excrétion urinaire, ainsi que de la résorption et la formation de la matrice osseuse. L’absorption du calcium est positivement influencée par le statut en vitamine D.
+Une réduction de la masse osseuse due à une insuffisance d’apport ou une malabsorption du calcium entraîne des atteintes squelettiques telles que l’ostéoporose ou l’ostéomalacie et augmente le risque de fractures.
+Les principales
+sources alimentaires
+de calcium sont les produits laitiers, les légumineuses, les fruits à coque, les produits céréaliers, certains légumes-feuilles (choux, blettes, épinards, etc.), les fruits de mer et certaines eaux dures riches en calcium et magnésium.
+Références nutritionnelles actualisées pour le calcium (mg/j)
+Groupes de population
+BNM
+RNP
+AS
+LSS
+Nourrissons de moins de 6 mois
+200
+Nourrissons de 6 mois et plus
+280
+Enfants de 1 à 3 ans
+390
+450
+Enfants de 4 à 10 ans
+680
+800
+Adolescents de 11 à 17 ans
+960
+1150
+Hommes et femmes de 18 à 24 ans
+860
+1000
+2500
+Hommes et femmes de 25 ans et plus
+750
+950
+2500
+Femmes enceintes ou allaitantes
+750
+950
+2500
+Chlore
+Dans l’organisme, le chlore est présent sous la forme de l’ion chlorure (Cl
+-
+). Il contribue à de nombreuses fonctions telles que le maintien de l’équilibre osmotique et acidobasique ainsi que l’activité musculaire et nerveuse.
+La déficience en chlore du fait d’un défaut d’apport est rare. Elle a été observée chez des nourrissons recevant un lait maternel ou un substitut de lait maternel déficient en chlore ou chez des patients recevant des produits de nutrition liquides déficients en chlore. Chez les nourrissons et les enfants, l’hypochlorémie peut notamment se manifester par des défauts de croissance, une léthargie, une irritabilité, une anorexie, des symptômes gastro-intestinaux et une faiblesse générale de l’organisme.
+Les principales
+sources alimentaires
+de chlore sont les aliments auxquels a été ajouté du chlorure de sodium au cours du procédé de transformation, pour sa conservation ou pour d’autres fins. Il s’agit notamment des charcuteries, des fromages, des poissons fumés salés.
+Références nutritionnelles actualisées pour le chlore (mg/j)
+Groupes de population
+AS
+Nourrissons de moins de 6 mois
+170
+Nourrissons de 6 mois et plus
+570
+Enfants de 1 à 3 ans
+1200
+Enfants de 4 à 8 ans
+1500
+Enfants de 9 à 13 ans
+1900
+Adolescents de 14 à 17 ans
+2300
+Hommes et femmes de 18 ans et plus
+2300
+Femmes enceintes
+2300
+Femmes allaitantes
+2300
+Chrome
+Le chrome trivalent est un élément-trace décrit initialement comme nécessaire à la régulation des métabolismes glucidiques, lipidiques et protéiques par l’insuline. Toutefois, les mécanismes moléculaires impliqués dans ses effets n’ont pas été clairement mis en évidence chez l’Homme et l’animal. L’essentialité des apports en tant que nutriment chez le sujet sain est actuellement remise en question.
+Le chrome se trouve dans les aliments de manière ubiquitaire. La table de composition des aliments du Ciqual ne renseigne pas les teneurs en chrome des aliments. Les principales sources alimentaires rapportées par l’Efsa sont la viande, les matières grasses, le pain et les céréales, le poisson, les légumineuses et les épices.
+En l’absence de données supplémentaires justifiant l'essentialité des apports en chrome chez le sujet sain, l’Anses n’a pas établi de référence nutritionnelle pour le chrome.
+Cuivre
+Le cuivre est un oligoélément essentiel soumis à une régulation homéostatique. Il intervient en tant que composant de nombreuses métalloenzymes engagées dans des réactions d'oxydo-réduction. Le cuivre joue un rôle dans la qualité des cartilages et l'intégrité du tissu conjonctif, la minéralisation osseuse, la régulation de neurotransmetteurs, la fonction cardiaque, les fonctions immunitaires et le métabolisme du fer. Enfin, le cuivre joue un rôle ambivalent dans le stress oxydant.
+Les symptômes de la carence en cuivre sont divers et incluent notamment une anémie hypochrome, une hypercholestérolémie, une neutropénie, une leucopénie et une neuromyélopathie.
+Les principales
+sources alimentaires
+de cuivre sont les abats, les crustacés et mollusques ainsi que les oléagineux.
+Références nutritionnelles actualisées pour le cuivre (mg/j)
+Groupes de population
+AS
+LSS
+Nourrissons de moins de 6 mois
+0,3
+Nourrissons de 6 mois et plus
+0,5
+Enfants de 1 à 3 ans
+0,8
+1
+Enfants de 4 à 6 ans
+1,0
+2
+Enfants de 7 à 10 ans
+1,2
+3
+Adolescents de 11 à 14 ans
+1,3
+4
+Adolescents de 15 à 17 ans
+1,5
+4
+Adolescentes de 15 à 17 ans
+1,1
+4
+Hommes de 18 ans et plus
+1,9
+5
+Femmes de 18 ans et plus
+1,5
+5
+Femmes enceintes ou allaitantes
+1,7
+Fer
+Le fer est nécessaire au transport et à l’utilisation de l’oxygène, ainsi qu’à différentes réactions d’oxydo-réduction.
+Le statut en fer est régulé par des mécanismes complexes qui concourent au maintien des concentrations intracellulaires et circulantes de fer. Ces mécanismes permettent le bon fonctionnement de l’organisme et protègent contre les conséquences délétères d’une surcharge en fer (le fer est un métal de transition pro-oxydant).
+Même si les pertes en fer ne sont pas régulées, elles sont limitées grâce à un recyclage efficace du fer des globules rouges. La régulation a lieu au niveau de l’absorption intestinale et des réserves, ce qui permet d’équilibrer les pertes et les apports et de répondre à l’accroissement des besoins dans certaines situations physiologiques telles que la grossesse ou la croissance.
+Le fer est présent dans les aliments sous deux formes, le fer héminique et le fer non héminique :
+le fer héminique est présent exclusivement dans la chair animale (viande et produits dérivés, abats, poissons et fruits de mer) dont il constitue, selon les espèces et les morceaux, 15 à 80 % du fer présent ;
+le fer non héminique (ou fer métallique) est, quant à lui, présent dans la plupart des aliments, quelle qu’en soit l’origine, animale ou végétale. Le taux d’absorption du fer héminique est supérieure à celui du fer métallique. Il est également moins variable en fonction du niveau des réserves en fer que celle du fer métallique. Le taux d’absorption du fer alimentaire dépend donc du niveau des réserves de l’organisme mais aussi de la proportion de fer héminique dans l’alimentation et de la présence de composés alimentaires affectant l’absorption du fer métallique.
+Une déficience en fer peut notamment entraîner une anémie ferriprive. Les populations les plus à risque sont les populations dont les besoins en fer sont élevés du fait de la croissance (nourrissons, enfants, femmes enceintes), de fortes pertes (femmes dont les pertes menstruelles sont abondantes, pathologies associées à des saignements) ou du fait d’une mauvaise absorption (par exemple du fait d’une inflammation ou d’une infection).
+Les principales
+sources alimentaires
+de fer sont le foie, les viandes (quel que soit leur type), les poissons et fruits de mer, les légumineuses, les noix, les céréales, le jaune d’œuf et les légumes à feuilles vertes.
+Références nutritionnelles actualisées pour le fer (mg/j)
+Groupes de population
+BNM
+RNP
+AS
+LSS
+*
+Nourrissons de moins de 6 mois
+0,3
+Nourrissons de 6 mois et plus
+8
+11
+Enfants de 1 à 2 ans
+4
+5
+10
+Enfants de 3 à 6 ans
+3
+4
+3 ans : 10
+4 à 6 ans : 15
+Enfants de 7 à 11 ans
+5
+6
+7 à 10 ans : 20
+11 ans : 30
+Adolescents de 12 à 17 ans
+8
+11
+12 à 14 ans : 30
+15 à 17 ans : 35
+Adolescentes de 12 à 17 ans non menstruées ou dont les pertes menstruelles sont faibles à modérées
+7
+11
+12 à 14 ans : 30
+15 à 17 ans : 35
+Adolescentes de 12 à 17 ans dont les pertes menstruelles sont élevées
+7
+13
+12 à 14 ans : 30
+15 à 17 ans : 35
+Hommes de 18 ans et plus
+6
+11
+40
+Femmes de 18 ans et plus dont les pertes menstruelles sont faibles à modérées
+7
+11
+40
+Femmes de 18 ans et plus dont les pertes menstruelles sont élevées
+7
+16
+40
+Femmes enceintes
+7
+16
+40
+Femmes allaitantes
+7
+16
+40
+Femmes ménopausées
+6
+11
+40
+*Valeurs d'apport sans risque (
+safe level of intake)
+issues de l'avis de l'Efsa de 2024
+Fluor
+Le fluor n’a pas de rôle essentiel connu dans la croissance et le développement et aucun signe de déficience en fluor n’a été identifié. Cependant, il joue un rôle dans la prévention des caries dentaires. Le fluor se fixe également dans les os mais pour l’heure, il n’existe pas de preuve d’un lien entre apport en fluor et solidité osseuse.
+Chez l’adulte, environ 40 % du fluor absorbé est associé aux tissus calcifiés (os et dents) et 1 % aux tissus mous, le reste étant excrété, majoritairement par les reins et dans une moindre mesure par la sueur et les fèces. Il n’existe pas de régulation homéostatique du fluor et les stocks dépendent directement du niveau d’apport.
+La table de composition des aliments du Ciqual ne renseigne pas sur les teneurs en fluor des aliments. Les principales sources alimentaires de fluor sont les eaux, les boissons et aliments reconstitués à partir d’eau fluorée (telles que les préparations pour nourrissons), le thé, les poissons marins et les sels fluorés. L’absorption intestinale du fluor est élevée : en moyenne 80 à 90 %. Les produits d’hygiène dentaire constituent également une source de fluor.
+Références nutritionnelles actualisées pour le fluor (mg/j)
+Groupes de population
+AS
+Groupes de population
+LSS
+Nourrissons de moins de 6 mois
+0,08
+Nourrissons de moins de 6 mois
+Nourrissons de 6 mois et plus
+0,4
+Nourrissons de 6 mois et plus
+Enfants de 1 à 3 ans
+0,6
+Enfants de 1 à 3 ans
+1,5
+Garçons de 4 à 6 ans
+Filles de 4 à 6 ans
+1,0
+0,9
+Garçons de 4 à 8 ans
+Filles de 4 à 8 ans
+2,5
+2,5
+Garçons de 7 à 10 ans
+Filles de 7 à 10 ans
+1,5
+1,4
+Garçons de 9 à 14 ans
+Filles de 9 à 14 ans
+5
+5
+Adolescents de 11 à 14 ans
+Adolescentes de 11 à 14 ans
+2,2
+2,3
+Adolescents de 15 à 17 ans
+Adolescentes de 15 à 17 ans
+3,2
+2,8
+Adolescents de 15 à 17 ans
+Adolescentes de 15 à 17 ans
+7
+7
+Hommes de 18 ans et plus
+Femmes de 18 ans et plus
+3,4
+2,9
+Hommes de 18 ans et plus
+Femmes de 18 ans et plus
+7
+7
+Femmes enceintes ou allaitantes
+2,9
+Femmes enceintes ou allaitantes
+7
+Iode
+L’iode est indispensable à la synthèse des hormones thyroïdiennes qui jouent un rôle fondamental dans les processus de croissance et de maturation cellulaire, la thermogénèse, l’homéostasie glucidique et lipidique ainsi que dans la modulation transcriptionnelle de la synthèse protéique. Le rôle de l’iode dans le développement cérébral du fœtus au cours des premiers mois de la grossesse est fondamental.
+Une déficience en iode est associée à une hypertrophie de la thyroïde et à l’apparition d’un goitre. Les formes sévères de carence peuvent conduire à une hypothyroïdie.
+Les principales
+sources alimentaires
+d’iode sont les algues, le sel iodé, les poissons marins, les mollusques et les crustacés, ainsi que le jaune d’œuf et le lait en fonction de l’alimentation des animaux.
+Références nutritionnelles actualisées pour l’iode (µg/j)
+Groupes de population
+AS
+LSS
+Nourrissons de moins de 6 mois
+90
+Nourrissons de 6 mois et plus
+70
+Enfants de 1 à 3 ans
+90
+200
+Enfants de 4 à 6 ans
+90
+250
+Enfants de 7 à 10 ans
+90
+300
+Adolescents de 11 à 14 ans
+120
+450
+Adolescents de 15 à 17 ans
+130
+500
+Hommes et femmes de 18 ans et plus
+150
+600
+Femmes enceintes ou allaitantes
+200
+600
+Magnesium
+A l’âge adulte, le corps humain contient environ 25 g de magnésium dont environ 50 à 60 % sont localisés dans les os et 25 % dans les muscles. Le magnésium extracellulaire ne représente que 1 % du magnésium corporel. Ce minéral intervient dans plus de trois cents systèmes enzymatiques. Il est impliqué dans de nombreuses voies métaboliques et fonctions physiologiques telles que :
+la production d'énergie et les réactions impliquant l’ATP (adénosine triphosphate), notamment dans les métabolismes intermédiaires des glucides, lipides, acides nucléiques et protéines ;
+le maintien du potentiel de membrane des cellules, le transport ionique, la régulation de flux de potassium ;
+le métabolisme du calcium.
+Un déficit en peut avoir de nombreuses conséquences pathologiques telles que des troubles gastro-intestinaux et rénaux. Une déficience peut entraîner une hypocalcémie et hypokaliémie avec des symptômes cardiaques et neurologiques.
+Les principales
+sources alimentaires
+de magnésium sont les oléagineux, le chocolat, le café, les céréales complètes ainsi que les mollusques et crustacés et certaines eaux minérales.
+Références nutritionnelles actualisées pour le magnésium (mg/j)
+La LSS s’applique au magnésium dissociable et à l’oxyde de magnésium consommé sous forme de compléments alimentaires ou ajouté aux boissons et aliments. Elle n’inclut pas le magnésium naturellement présent dans les aliments.
+Groupes de population
+AS
+LSS
+Nourrissons de moins de 6 mois
+25
+Nourrissons de 6 mois et plus
+80
+Enfants de 1 à 3 ans
+180
+Enfants de 4 à 6 ans
+210
+250
+Enfants de 7 à 10 ans
+240
+250
+Adolescents de 11 à 14 ans
+265
+250
+Adolescents de 15 à 17 ans
+295
+250
+Adolescentes de 15 à 17 ans
+225
+250
+Hommes de 18 ans et plus
+380
+250
+Femmes de 18 ans et plus
+300
+250
+Femmes enceintes ou allaitantes
+300
+250
+Molybdène
+Le molybdène est un composé essentiel de certaines enzymes qui catalysent des réactions d’oxydo-réduction et intervient ainsi notamment dans le métabolisme de certains acides aminés.
+A l’exception d’un seul cas observé chez un homme en nutrition parentérale sans molybdène prolongée, aucun signe clinique de déficience en molybdène n’a été observé chez l’homme sain.
+La table de composition des aliments du Ciqual ne renseigne pas sur les teneurs en molybdène des aliments. D’autres tables de composition indiquent que le molybdène est présent dans presque tous les aliments à l’état de traces. Les aliments en contenant des quantités élevées sont les légumineuses, les céréales et produits céréaliers, les abats (foie, rognons) et les noix.
+Références nutritionnelles actualisées pour le molybdène (µg/j)
+Groupes de population
+AS
+LSS
+Nourrissons de moins de 6 mois
+2
+Nourrissons de 6 mois et plus
+30
+Enfants de 1 à 3 ans
+35
+100
+Enfants de 4 à 6 ans
+65
+200
+Enfants de 7 à 10 ans
+75
+250
+Adolescents de 11 à 14 ans
+80
+400
+Adolescents de 15 à 17 ans
+80
+500
+Hommes et femmes de 18 ans et plus
+95
+600
+Femmes enceintes ou allaitantes
+95
+600
+Phosphore
+Le phosphore existe dans l’organisme sous forme de phosphates, notamment de calcium et de potassium. Chez l’adulte, environ 85 % du phosphore se situe dans les os et les dents.
+Le phosphore est impliqué dans de nombreux processus physiologiques tels que la mise en réserve et le transport de l’énergie, la régulation de l'équilibre acidobasique de l’organisme et de la signalisation cellulaire, la minéralisation osseuse et dentaire. De plus, c’est un composant essentiel des membranes biologiques.
+La carence en phosphore est rarement due à un déficit d’apport mais plutôt à des troubles métaboliques, à une septicémie, à l’alcoolisme chronique ou à des traumatismes majeurs. Les signes cliniques de la carence sont très variables. Parmi eux, on peut citer l’anorexie, l’anémie, la faiblesse musculaire, les douleurs osseuses, le rachitisme chez l’enfant et l’ostéomalacie chez l’adulte.
+Les principales
+sources alimentaires
+de phosphore sont le lait de vache et les produits laitiers, les œufs, les oléagineux, le poisson, les abats (principalement le foie) et la viande.
+Références nutritionnelles actualisées pour le phosphore (mg/j)
+Groupes de population
+AS
+Nourrissons de moins de 6 mois
+100
+Nourrissons de 6 mois et plus
+160
+Enfants de 1 à 3 ans
+250
+Enfants de 4 à 6 ans
+440
+Enfants de 7 à 10 ans
+440
+Adolescents de 11 à 17 ans
+Adolescentes de 11 à 17 ans
+640
+640
+Hommes et femmes de 18 ans et plus
+550
+Femmes enceintes ou allaitantes
+550
+Potassium
+Le potassium joue un rôle fondamental dans la transmission nerveuse, la contraction musculaire et la fonction cardiaque. Il est également impliqué dans la sécrétion d’insuline, dans les métabolismes glucidique et protéique et dans l’équilibre acidobasique.
+Une carence en potassium (hypokaliémie) se traduit principalement par des troubles du rythme cardiaque, des crampes, une fatigue et une polyurie. Elle est généralement causée par une augmentation des pertes de potassium (dues par exemple à la diarrhée ou aux vomissements) ou à un apport alimentaire insuffisant (dû le plus souvent à des régimes très hypocaloriques ou à de la malnutrition).
+Les principales
+sources alimentaires
+de potassium sont le chocolat, la banane, les légumes et les produits laitiers.
+Références nutritionnelles actualisées pour le potassium (mg/j)
+Groupes de population
+AS
+Nourrissons de moins de 6 mois
+400
+Nourrissons de 6 mois et plus
+750
+Enfants de 1 à 3 ans
+800
+Enfants de 4 à 6 ans
+1100
+Enfants de 7 à 10 ans
+1800
+Adolescents de 11 à 14 ans
+2700
+Adolescents de 15 à 17 ans
+3500
+Hommes et femmes de 18 ans et plus
+3500
+Femmes enceintes
+3500
+Femmes allaitantes
+4000
+Sélénium
+Le sélénium est un oligoélément dont les propriétés physicochimiques sont proches de celles du soufre. Il est impliqué dans le métabolisme des hormones thyroïdiennes et dans les défenses antioxydantes.
+Des déficiences en sélénium peuvent être observées chez des sujets recevant une nutrition parentérale sans sélénium. Leurs symptômes incluent des faiblesses musculaires.
+Les principales
+sources alimentaires
+de sélénium sont certains poissons et fruits de mer, la viande, les œufs et les oléagineux (particulièrement la noix du Brésil).
+Références nutritionnelles actualisées pour le sélénium (µg/j)
+Groupes de population
+AS
+LSS*
+Nourrissons de 4 à 6 mois
+12,5
+45
+Nourrissons de plus de 6 mois
+15
+55
+Enfants de 1 à 3 ans
+15
+70
+Enfants de 4 à 6 ans
+20
+95
+Enfants de 7 à 10 ans
+35
+130
+Adolescents de 11 à 14 ans
+55
+180
+Adolescents de 15 à 17 ans
+70
+230
+Hommes et femmes de 18 ans et plus
+70
+255
+Femmes enceintes
+70
+255
+Femmes allaitantes
+85
+255
+*Valeurs issues de l'avis de l'Efsa de 2023
+Sodium
+Le sodium est généralement présent sous forme de chlorure de sodium (NaCl). Le sodium joue un rôle déterminant dans la régulation de la pression osmotique et donc du volume du liquide extracellulaire, pour les transmissions nerveuses et les contractions musculaires. Il joue également un rôle important dans l’absorption intestinale du chlore, des acides aminés, du glucose et de l'eau et dans leur réabsorption au niveau rénal. Le sodium est éliminé principalement par la voie urinaire et la transpiration.
+Une carence sévère en sodium est associée à l’apparition d’œdème cérébraux, avec malaises, nausées, pertes de conscience et convulsions
+Les principales
+sources alimentaires
+de sodium sont le sel de table, les condiments et sauces ainsi que la charcuterie et le fromage.
+Références nutritionnelles actualisées pour le sodium (mg/j)
+Groupes de population
+AS
+LSS
+Nourrissons de moins de 6 mois
+110
+Nourrissons de 6 mois et plus
+370
+Enfants de 1 à 3 ans
+800
+1200
+Enfants de 4 à 8 ans
+1000
+1500
+Enfants de 9 à 13 ans
+1200
+1800
+Adolescents de 14 à 17 ans
+1500
+2300
+Hommes et femmes de 18 ans et plus
+1500
+2300
+Femmes enceintes
+1500
+2300
+Femmes allaitantes
+1500
+2300
+Zinc
+Le zinc est un oligoélément essentiel impliqué dans de nombreuses fonctions cellulaires. Il intervient dans l’activité de près de 300 enzymes et celle de plus de 2500 facteurs de transcription.
+La biodisponibilité du zinc est étroitement dépendante de nombreux facteurs alimentaires qui peuvent interférer avec cet élément, comme les phytates (présents dans les céréales et les légumineuses) qui réduisent son absorption.
+La carence en zinc entraîne un ralentissement de la croissance staturopondérale et une diminution des fonctions du système immunitaire.
+Les principales
+sources alimentaires
+de zinc sont la viande, les abats, le fromage, les légumineuses, les poissons et les fruits de mer.
+Références nutritionnelles actualisées pour le zinc (mg/j)
+Groupes de population
+Niveaux d’apports en phytates (mg/j)
+BNM
+RNP
+AS
+LSS
+Nourrissons de moins de 6 mois
+2
+Nourrissons de 6 mois et plus
+2,9
+Enfants de 1 à 3 ans
+3,6
+4,3
+7
+Enfants de 4 à 6 ans
+4,6
+5,5
+10
+Enfants de 7 à 10 ans
+6,2
+7,4
+13
+Adolescents de 11 à 14 ans
+8,8
+10,7
+18
+Adolescents de 15 à 17 ans
+11,8
+14,2
+22
+Adolescentes de 15 à 17 ans
+9,9
+11,9
+22
+Hommes de 18 ans et plus
+300
+7,5
+9,4
+25
+600
+9,3
+11,7
+900
+11,0
+14,0
+Femmes de 18 ans et plus
+300
+6,2
+7,5
+25
+600
+7,6
+9,3
+900
+8,9
+11
+Femmes enceintes
+300
+9,1
+25
+600
+10,9
+300
+12,6
+Femmes allaitantes
+300
+10,4
+25
+600
+12,2
+300
+13,9
+Lire la suite
+Aller plus loin
+Tout savoir sur les vitamines : rôles, bienfaits et risques
+Essentielles pour le bon fonctionnement de l'organisme, les vitamines occupent une place centrale dans notre alimentation. Quels sont leurs bienfaits sur notre santé ? Où les trouver dans nos assiettes ? Et comment éviter les carences qui peuvent fragiliser notre équilibre ?  À travers ce dossier, nous vous proposons de découvrir les multiples facettes des vitamines, de démêler le vrai du faux, et de mettre en lumière leur importance dans la prévention et le maintien de notre bien-être.
+En savoir plus
+Consulter notre actualité "Publication des nouvelles références nutritionnelles en vitamines et minéraux pour la population française"

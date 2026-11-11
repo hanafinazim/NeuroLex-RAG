@@ -1,0 +1,45 @@
+﻿
+[
+  {
+    "id": "DOC001",
+    "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+    "organization": "Santé publique France",
+    "publication_date": "2018-12",
+    "format": "PDF",
+    "language": "fr",
+    "pages": 62,
+    "category": "Nutrition et alimentation",
+    "file": "DOC001_recommandations_alimentaires.pdf",
+    "extraction_test": true,
+    "license": "A vérifier",
+    "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique"
+  },
+  {
+    "id": "DOC002",
+    "title": "Les références nutritionnelles en vitamines et minéraux",
+    "organization": "ANSES",
+    "publication_date": "2025-02-21",
+    "format": "HTML",
+    "language": "fr",
+    "pages": null,
+    "category": "Vitamines et minéraux",
+    "file": "DOC002_references_nutritionnelles.html",
+    "extraction_test": true,
+    "license": "A vérifier",
+    "source_url": "https://www.anses.fr/fr/article/references-nutritionnelles-vitamines-mineraux"
+  },
+  {
+    "id": "DOC003",
+    "title": "Programme de travail 2024",
+    "organization": "ANSES",
+    "publication_date": "2024",
+    "format": "PDF",
+    "language": "fr",
+    "pages": 112,
+    "category": "Nutrition et alimentation",
+    "file": "DOC003_programme_travail_anses_2024.pdf",
+    "extraction_test": true,
+    "license": "CC BY-NC-ND",
+    "source_url": null
+  }
+]
