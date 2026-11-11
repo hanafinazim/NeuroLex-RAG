@@ -1,0 +1,822 @@
+
+--- Page 1 ---
+Apport en glucides chez 
+l’adulte et l’enfant
+Résumé de la ligne directrice de l’OMS
+
+--- Page 2 ---
+Apport en glucides chez l’adulte et l’enfant : résumé de la ligne directrice de l’OMS [Carbohydrate intake for adults 
+and children : WHO guideline summary]
+ISBN 978-92-4-008341-7 (version électronique)
+ISBN 978-92-4-008342-4 (version imprimée)
+© Organisation mondiale de la Santé 2023
+Certains droits réservés. La présente œuvre est disponible sous la licence Creative Commons Attribution – 
+Pas d’utilisation commerciale – Partage dans les mêmes conditions 3.0 IGO (CC BY-NC-SA 3.0 IGO ; https://
+creativecommons.org/licenses/by-nc-sa/3.0/igo/deed.fr ).  
+Aux termes de cette licence, vous pouvez copier, distribuer et adapter l’œuvre à des fins non commerciales, pour 
+autant que l’œuvre soit citée de manière appropriée, comme il est indiqué ci-dessous. Dans l’utilisation qui sera 
+faite de l’œuvre, quelle qu’elle soit, il ne devra pas être suggéré que l’OMS approuve une organisation, des produits 
+ou des services particuliers. L ’utilisation du logo de l’OMS est interdite. Si vous adaptez cette œuvre, vous êtes 
+tenu de diffuser toute nouvelle œuvre sous la même licence Creative Commons ou sous une licence équivalente. 
+Si vous traduisez cette œuvre, il vous est demandé d’ajouter la clause de non-responsabilité suivante à la citation 
+suggérée : « La présente traduction n’a pas été établie par l’Organisation mondiale de la Santé (OMS). L ’OMS ne 
+saurait être tenue pour responsable du contenu ou de l’exactitude de la présente traduction. L ’édition originale 
+anglaise est l’édition authentique qui fait foi ». 
+Toute médiation relative à un différend survenu dans le cadre de la licence sera menée conformément au 
+Règlement de médiation de l’Organisation mondiale de la propriété intellectuelle ( https://www.wipo.int/amc/fr/
+mediation/rules/index.html ). 
+Citation suggérée.  Apport en glucides chez l’adulte et l’enfant : résumé de la ligne directrice de l’OMS 
+[Carbohydrate intake for adults and children : WHO guideline summary]. Genève, Organisation mondiale de la 
+Santé, 2023. Licence : CC BY-NC-SA 3.0 IGO.
+Catalogage à la source.  Disponible à l’adresse https://iris.who.int/?locale-attribute=fr& .
+Ventes, droits et licences.  Pour acheter les publications de l’OMS, voir https://www.who.int/publications/book-
+orders. Pour soumettre une demande en vue d’un usage commercial ou une demande concernant les droits et 
+licences, voir https://www.who.int/fr/copyright .  
+Matériel attribué à des tiers.  Si vous souhaitez réutiliser du matériel figurant dans la présente œuvre qui est 
+attribué à un tiers, tel que des tableaux, figures ou images, il vous appartient de déterminer si une permission 
+doit être obtenue pour un tel usage et d’obtenir cette permission du titulaire du droit d’auteur. L ’utilisateur 
+s’expose seul au risque de plaintes résultant d’une infraction au droit d’auteur dont est titulaire un tiers sur un 
+élément de la présente œuvre.
+Clause générale de non-responsabilité.  Les appellations employées dans la présente publication et la 
+présentation des données qui y figurent n’impliquent de la part de l’OMS aucune prise de position quant au 
+statut juridique des pays, territoires, villes ou zones, ou de leurs autorités, ni quant au tracé de leurs frontières 
+ou limites. Les traits discontinus formés d’une succession de points ou de tirets sur les cartes représentent des 
+frontières approximatives dont le tracé peut ne pas avoir fait l’objet d’un accord définitif.  
+La mention de firmes et de produits commerciaux ne signifie pas que ces firmes et ces produits commerciaux 
+sont agréés ou recommandés par l’OMS, de préférence à d’autres de nature analogue. Sauf erreur ou omission, 
+une majuscule initiale indique qu’il s’agit d’un nom déposé.
+L ’OMS a pris toutes les précautions raisonnables pour vérifier les informations contenues dans la présente 
+publication. Toutefois, le matériel publié est diffusé sans aucune garantie, expresse ou implicite. La responsabilité 
+de l’interprétation et de l’utilisation dudit matériel incombe au lecteur. En aucun cas, l’OMS ne saurait être tenue 
+pour responsable des préjudices subis du fait de son utilisation. 
+Cover illustration by Adele Jackson
+
+--- Page 3 ---
+iii
+Résumé de la ligne directrice  1
+Contexte 1
+Objectif, portée et méthodologie  2
+Données probantes 2
+Recommandations et justification 4
+Mise en application des recommandations 1 0
+Références bibliographiques  1 1
+Annexe  1 5
+Table des matières
+
+--- Page 4 ---
+iv
+Note
+Le présent document résume des lignes directrices de l’OMS dont la version complète est accessible 
+en anglais seulement à l’adresse https://www.who.int/publications/i/item/9789240073593 . Ce résumé 
+ne contient pas toutes les informations figurant dans la version intégrale des lignes directrices, mais 
+son contenu est directement extrait de la version complète et, par conséquent, il est identique aux 
+informations qui s’y trouvent. La mention « ces lignes directrices » ou « les lignes directrices » employée 
+ici désigne la version complète des lignes directrices.
+
+--- Page 5 ---
+1
+Résumé de la ligne directrice
+Contexte
+Les maladies non transmissibles (MNT) sont la principale cause de mortalité dans le monde. En 2019, on 
+estime qu’elles ont entraîné environ 41 millions des 55 millions de décès enregistrés (1). Près de la moitié 
+de ces décès étaient prématurés (c’est-à-dire qu’ils concernaient des personnes âgées de moins de 70 ans) 
+et sont survenus dans des pays à revenu faible ou intermédiaire. L ’obésité est un facteur de risque de MNT 
+liées à l’alimentation et est associée à des millions de décès dans le monde (2, 3). En 2016, plus de 1,9 milliard 
+d’adultes âgés de 18 ans et plus étaient en surpoids (4) et, parmi eux, plus de 600 millions étaient obèses. 
+L ’attention portée à la prévention et à la prise en charge des MNT et de l’obésité s’est récemment accentuée 
+en raison de la pandémie de COVID-19, car on constate de plus en plus que les personnes obèses ou présentant 
+certaines MNT courent un risque accru d’issues défavorables associées à la COVID-19 (5–9). Les facteurs de 
+risque modifiables tels qu’une alimentation malsaine, l’inactivité physique, le tabagisme et l’usage nocif de 
+l’alcool sont des facteurs de risque majeurs de MNT et d’obésité. La qualité des glucides dans l’alimentation 
+en tant qu’élément susceptible de moduler le risque de MNT et d’obésité a été largement étudiée.
+Les glucides sont présents dans une grande variété d’aliments, principalement d’origine végétale, et 
+constituent la principale source d’énergie (calories) dans l’alimentation de nombreuses personnes. La 
+métabolisation des glucides produit du glucose, qui est la principale source de « carburant » métabolique 
+pour le cerveau et d’autres organes et tissus du corps. Les glucides peuvent être regroupés de différentes 
+manières et désignés par divers termes. Au niveau le plus élémentaire, les glucides sont constitués 
+d’éléments de base appelés monosaccharides et peuvent être classés, en fonction de leur degré de 
+polymérisation (nombre de monosaccharides liés entre eux), en sucres (mono- et disaccharides), en 
+oligosaccharides (glucides à chaîne courte) ou en polysaccharides (amidon) (10).
+Le concept de « qualité » des glucides fait référence à la nature et à la composition des glucides dans un aliment 
+ou dans l’alimentation, notamment la proportion de sucres, la rapidité avec laquelle les polysaccharides sont 
+métabolisés et libèrent du glucose dans l’organisme (digestibilité) et la quantité de fibres alimentaires (11–13). De 
+manière générale, on considère que les glucides qui sont digérés lentement dans l’intestin grêle ou qui y transitent 
+sans être digérés sont de « haute qualité », et que les glucides rapidement digérés tels que les sucres sont de 
+« faible qualité ». Les fibres alimentaires, en particulier, sont un élément important de la qualité des glucides. Elles 
+peuvent être définies de différentes manières, bien que quasiment toutes les définitions partagent le concept 
+selon lequel les fibres alimentaires sont résistantes à la digestion par les enzymes présentes dans l’intestin 
+grêle des humains (10). La consommation de glucides de faible qualité est souvent associée à une mauvaise 
+qualité globale de l’alimentation et peut avoir des effets délétères sur la santé, tandis que la consommation de 
+glucides de haute qualité est souvent associée à une bonne qualité globale de l’alimentation et s’est avérée avoir 
+un impact positif sur la santé (14). Un apport élevé en sucres libres, par exemple, est associé à un risque accru 
+d’obésité et de MNT liées à l’alimentation. Cela a conduit l’Organisation mondiale de la Santé (OMS) à publier des 
+orientations sur la limitation de l’apport en sucres libres (15). À l’inverse, il a été démontré qu’un apport élevé en 
+fibres alimentaires et la consommation d’aliments contenant généralement des glucides de haute qualité — tels 
+que les céréales complètes, les fruits, les légumes et les légumineuses — améliorent globalement la santé (16–20).
+Il est recommandé depuis longtemps d’inclure dans l’alimentation des fibres alimentaires et des glucides 
+de haute qualité provenant de céréales complètes, de légumes, de fruits et de légumineuses afin 
+d’améliorer et de maintenir la santé cardiométabolique et la santé en général. Bien que les apports en 
+nutriments et la consommation d’aliments de haute qualité varient considérablement d’une population à 
+l’autre et au sein de celles-ci dans différents contextes, ils sont généralement faibles à l’échelle mondiale 
+par rapport aux valeurs recommandées dans la présente ligne directrice et à d’autres valeurs de référence  
+
+--- Page 6 ---
+2
+nationales (21–28). La faible consommation de fruits et légumes dans les pays à revenu faible ou 
+intermédiaire est particulièrement préoccupante : des estimations récentes semblent indiquer que moins 
+de 20 % à 30 % des habitants de ces pays suivent les recommandations de l’OMS en la matière (29, 30).
+Objectif, portée et méthodologie
+L ’objectif de cette ligne directrice est de fournir des orientations sur l’apport en glucides, notamment l’apport en 
+fibres alimentaires et les sources alimentaires de glucides bonnes pour la santé, à l’intention des décideurs, des 
+gestionnaires de programmes, des professionnels de la santé et d’autres parties prenantes, afin de promouvoir 
+une alimentation saine. Elle a été élaborée conformément par le sous-groupe sur l’alimentation et la santé du 
+Groupe consultatif d’experts sur les directives nutritionnelles (NUGAG) de l’OMS au processus d’élaboration 
+des lignes directrices de l’OMS, tel que décrit dans le manuel WHO handbook for guideline development (31). Ce 
+processus comprend un examen des données probantes collectées de manière systématique par un groupe 
+d’experts international pluridisciplinaire ; l’évaluation de la qualité des données probantes suivant la méthode 
+GRADE (Grading of Recommendations Assessment, Development and Evaluation)1 ; et la prise en compte d’autres 
+facteurs potentiellement atténuants2 lors de la transposition des données probantes en recommandations. 
+Cette ligne directrice a été examinée par un groupe d’experts externes et les parties intéressées ont été invitées 
+à faire part de leurs commentaires lors de consultations publiques. Les orientations contenues dans cette ligne 
+directrice remplacent les précédentes orientations de l’OMS sur l’apport en glucides, y compris celles élaborées 
+en 1989 par le Groupe d’étude de l’OMS sur l’alimentation, la nutrition et la prévention des maladies chroniques 
+(32) et celles issues de la Consultation conjointe OMS/FAO d’experts sur l’alimentation, la nutrition et la prévention 
+des maladies chroniques de 2002 (33).
+Données probantes
+Les données probantes issues de revues systématiques d’essais contrôlés randomisés (ECR) et d’études 
+d’observation prospectives menées chez des adultes (18, 34–39)  montrent qu’un apport plus élevé en 
+fibres alimentaires peut entraîner une légère diminution de diverses mesures de l’adiposité (degré de 
+certitude des données probantes : modéré à élevé) et est associé à un moindre risque de développer  
+et/ou de mourir de maladies cardiovasculaires, de diabète de type 2 et de cancer (degré de certitude des 
+données probantes : modéré). Une consommation plus élevée de céréales complètes, de légumes, de fruits 
+et de légumineuses est également associée à une réduction du risque de développer et/ou de mourir de 
+maladies cardiovasculaires (degré de certitude des données probantes : modéré). Consommer davantage 
+de céréales complètes et de fruits et légumes est également associé à un moindre risque de développer  
+et/ou de mourir d’un cancer (degré de certitude des données probantes : modéré). Une consommation plus 
+élevée de céréales complètes (degré de certitude des données probantes : modéré) et de légumineuses 
+(degré de certitude des données probantes : très faible) est associée à un moindre risque de développer un 
+diabète de type 2. Les données probantes issues d’études évaluant les effets ou les associations d’aliments 
+et de régimes alimentaires à faible indice glycémique et/ou à faible charge glycémique ont également été 
+examinées. Les résultats des études d’observation en termes de bénéfices au regard de la mortalité et des 
+MNT n’étaient pas homogènes (degré de certitude des données probantes : très faible à modéré) et les ECR 
+ont mis en évidence une amélioration minime, voire inexistante, des facteurs de risque cardiométaboliques 
+(degré de certitude des données probantes : très faible à élevé). Les preuves directes des effets sur la santé 
+des fibres alimentaires, des céréales complètes, des légumes, des fruits et des légumineuses chez les 
+enfants étaient limitées, mais concordaient avec les résultats observés chez les adultes (40).
+Interprétation des données probantes
+Plusieurs observations ont été faites lors de l’interprétation des résultats des revues systématiques, 
+certaines fondées directement sur les données issues de ces revues et d’autres étayées par des 
+1 http://www.gradeworkinggroup.org /
+2 Parmi ces facteurs figurent les effets souhaitables et indésirables de l’intervention, le niveau de priorité du problème 
+visé par la recommandation, les valeurs et les préférences relatives à la recommandation dans différents contextes, 
+le coût des options dont disposent les responsables de la santé publique et les administrateurs de programmes dans 
+différents contextes, la faisabilité et l’acceptabilité de l’application de la recommandation dans différents contextes et les 
+conséquences potentielles en matière d’équité et de droits humains.
+
+--- Page 7 ---
+3
+informations et des questions de fond qui participent à établir le contexte dans lequel s’inscrivent les 
+recommandations (31). Elles sont résumées ci-dessous.
+Impact sur les mesures de l’adiposité. Dans des ECR de courte durée (généralement inférieure à 6 mois), on 
+a observé une perte de poids mineure lorsque l’apport en fibres alimentaires et la consommation de céréales 
+complètes, de légumes, de fruits et de légumineuses1 augmentaient. Les données établissant une association 
+à long terme avec le poids corporel issues d’études d’observation prospectives corroboraient les effets 
+observés dans les ECR et suggéraient généralement un bénéfice (20, 41–43) ; toutefois, les données provenant 
+des études d’observation prospectives étaient beaucoup plus limitées que celles issues des ECR et n’ont pas été 
+formellement incluses dans la base de données probantes. Étant donné que les données montrant un impact à 
+long terme sur le poids corporel étaient limitées mais cohérentes tant avec les effets à court terme observés sur 
+le poids corporel dans le cadre des ECR qu’avec les associations avec les effets sur les maladies observés dans les 
+études de cohortes prospectives, d’une part, et que les données sur les effets sur les maladies étaient très solides 
+et donc suffisantes à elles seules pour justifier la formulation de recommandations, d’autre part, l’accent a été 
+mis sur les preuves d’associations avec les effets sur les maladies lors de l’élaboration des recommandations.
+Impact sur les marqueurs intermédiaires et les facteurs de risque de maladie cardiométabolique.  Des 
+ECR de courte durée (généralement inférieure à 6 mois) ont mis en évidence des changements favorables 
+au niveau de certains marqueurs intermédiaires et facteurs de risque de maladie cardiométabolique — 
+notamment le cholestérol LDL et la glycémie à jeun — lorsque l’apport en fibres alimentaires augmentait. 
+Toutefois, les résultats obtenus lorsque les différentes sources de fibres (céréales complètes, légumes, fruits 
+et légumineuses) étaient étudiées séparément étaient moins concordants et les preuves d’un effet sur les 
+marqueurs intermédiaires et les facteurs de risque étaient minces. Cela était quelque peu inattendu, compte 
+tenu des fortes associations avec l’apport en fibres alimentaires et la consommation de céréales complètes, 
+de légumes, de fruits et de légumineuses, mais peut s’expliquer par des considérations méthodologiques 
+relatives aux ECR, notamment des variations dans la durée des essais et la nature des interventions. 
+Néanmoins, les résultats n’étaient pas incompatibles avec les effets sur les maladies obtenus dans les études 
+de cohortes prospectives — c’est-à-dire qu’il n’y avait aucune preuve d’effet défavorable sur les marqueurs 
+intermédiaires ou les facteurs de risque de maladie cardiométabolique lorsque l’apport en fibres alimentaires 
+et la consommation de céréales complètes, de légumes, de fruits ou de légumineuses augmentaient.
+Résultats en matière de santé bucco-dentaire.  Une moindre importance a été accordée aux résultats 
+de la revue systématique des études portant sur la santé bucco-dentaire (35) lors de la formulation des 
+recommandations parce que les données étaient limitées, provenaient de nombreux types d’études 
+différents, étaient basées sur des expositions qui ne correspondaient pas strictement aux questions PICO 
+et concordaient généralement avec les résultats des autres revues systématiques. Par conséquent, les 
+résultats de cette revue ne sont pas présentés dans les profils de données probantes GRADE figurant dans 
+la version complète de la présente ligne directrice.
+Indice glycémique et charge glycémique. En interprétant les résultats observés pour un indice glycémique 
+et une charge glycémique plus faibles, le sous-groupe du NUGAG sur l’alimentation et la santé a noté qu’il n’y 
+avait pas de bénéfice constant des régimes alimentaires avec un indice glycémique ou une charge glycémique 
+plus faibles dans les études d’observation, et peu ou pas d’amélioration des facteurs de risque cardiomé -
+tabolique associée à un indice glycémique ou à une charge glycémique plus faibles dans les ECR. En outre, 
+étant donné que les recommandations sur l’apport en glucides ont été formulées dans le contexte des autres 
+orientations de l’OMS en matière d’alimentation saine, le fait que l’indice glycémique et la charge glycémique 
+ne fournissent des informations que sur la façon dont un aliment affecte la glycémie postprandiale sans tenir 
+compte d’autres composants potentiellement indésirables de l’aliment susceptibles de contribuer à réduire 
+la qualité de l’alimentation a été une considération clé pour le sous-groupe du NUGAG sur l’alimentation et la 
+santé. Sachant que l’on dispose de données plus solides et plus concordantes concernant les bienfaits pour 
+la santé des aliments contenant des fibres alimentaires et des glucides complets, le sous-groupe du NUGAG 
+sur l’alimentation et la santé a conclu que fournir des conseils sur les fibres alimentaires et les sources alimen-
+1 La revue systématique de 2019 (34), qui portait sur un nombre limité d’ECR évaluant les effets de la consommation de 
+légumineuses, et donc de fibres alimentaires, sur les mesures de l’adiposité, n’a pas mis en évidence d’effet significatif sur 
+le poids corporel. Les données issues d’une revue systématique de 2016, qui n’a pas été formellement incluse dans la base 
+de données probantes et qui visait à évaluer plus largement les effets des légumineuses sur le poids corporel en incluant 
+davantage d’essais, ont établi que la consommation de légumineuses entraînait une réduction du poids corporel (44).
+
+--- Page 8 ---
+4
+taires de glucides était le moyen le plus efficace d’améliorer la qualité des glucides. Aucune recommandation 
+n’a donc été formulée sur l’indice glycémique et la charge glycémique.
+Détermination des niveaux d’apport recommandés.  Les données des analyses dose-réponse semblent 
+indiquer qu’un apport en fibres alimentaires supérieur à 30 g par jour et une consommation de fruits et 
+légumes allant jusqu’à 800 g par jour confèrent des avantages supplémentaires. Toutefois, les données sur 
+ces niveaux d’apport étaient limitées et ne permettaient pas de tirer de conclusions définitives. De plus, 
+d’un point de vue pratique, il a été jugé prudent de déterminer les apports recommandés à des niveaux 
+pour lesquels il existait à la fois des preuves solides d’un bénéfice pour la santé et une probabilité que ces 
+apports puissent être atteints dans la plupart, voire la totalité, des contextes. Les apports recommandés en 
+fibres alimentaires et en fruits et légumes ont été formulés en conséquence.
+On a également observé une relation dose-réponse entre la consommation de céréales complètes et plusieurs 
+effets sur la santé. Cependant, le sous-groupe du NUGAG sur l’alimentation et la santé a conclu qu’il serait 
+probablement plus difficile de mettre en œuvre des recommandations quantitatives pour les céréales complètes 
+que pour les fibres alimentaires ou les fruits et légumes. En effet, contrairement aux fruits et légumes, les céréales 
+complètes ne sont souvent pas consommées directement, mais elles entrent dans la composition d’aliments 
+préparés tels que le pain ou les pâtes. De plus, contrairement aux fibres alimentaires, les céréales complètes ne 
+figurent généralement pas dans les déclarations nutritionnelles ni sur les étiquettes des aliments emballés. Les 
+résultats des relations dose-réponse sont présentés dans la revue systématique de 2019 de Reynolds et al. (34).
+Effets indésirables.  Très peu d’effets indésirables ont été observés avec une élévation de l’apport en fibres 
+alimentaires et de la consommation de céréales complètes, de légumes, de fruits ou de légumineuses. 
+Toutefois, des études de cohortes prospectives ont montré qu’un apport plus élevé en fibres alimentaires 
+ou une consommation plus élevée de céréales complètes étaient associés à un risque accru de cancer de 
+l’endomètre et de cancer de la prostate, respectivement. Le degré de certitude des données probantes 
+pour ces deux associations était très faible et faible, respectivement, et il n’y a pas de mécanisme biologique 
+clair qui expliquerait ces relations potentielles. D’autres données provenant d’études cas-témoins qui ne 
+sont pas formellement incluses dans l’examen des données probantes mettent en évidence un risque 
+réduit de cancer de l’endomètre avec un apport plus élevé en fibres (45) et un risque réduit de cancer de la 
+prostate avec une consommation plus élevée de céréales complètes (46). Par conséquent, le sous-groupe 
+du NUGAG sur l’alimentation et la santé n’a pas estimé que ces associations observées l’emportaient sur les 
+associations robustes observées entre la consommation de fibres alimentaires et de céréales complètes 
+et la réduction du risque de maladies cardiométaboliques, d’autres types de cancer et de mortalité. Ils 
+ont également noté que de travaux de recherche supplémentaires sont nécessaires pour étudier les 
+associations observées. En outre, un régime alimentaire avec une moindre charge glycémique était associé 
+à un risque accru de mortalité par cancer ; toutefois, les données proviennent d’une seule étude de cohorte 
+prospective associée à un degré de certitude des données probantes très faible. Comme indiqué ci-dessus, 
+il n’y a pas de mécanisme biologique clair qui expliquerait cette relation potentielle, mais étant donné les 
+limites de l’indice glycémique et de la charge glycémique décrites au point 4 ci-dessus, il est difficile de tirer 
+des conclusions définitives sur cette observation.
+Évaluation des données probantes relatives aux enfants. Les données probantes concernant les effets sur 
+la santé de l’apport en fibres alimentaires et de la consommation de céréales complètes, de légumes, de 
+fruits et de légumineuses chez les enfants sont limitées, mais concordent avec les résultats observés dans 
+les études menées chez les adultes. Par conséquent, le sous-groupe du NUGAG sur l’alimentation et la santé 
+a conclu qu’il serait approprié d’extrapoler les résultats obtenus pour les adultes aux enfants. Les calculs 
+utilisés pour obtenir les niveaux quantitatifs d’apport en fibres alimentaires et de consommation de fruits 
+et légumes sont décrits en annexe.
+Recommandations et justification
+Chaque recommandation s’inscrit dans le contexte des autres lignes directrices de l’OMS en matière 
+d’alimentation saine, notamment celles sur les sucres (15), le sodium (47), le potassium (48), les graisses 
+totales (49), les acides gras saturés et les acides gras trans (50), les acides gras polyinsaturés (32)1 et les édulcorants 
+sans sucre (51). Une explication de la force des recommandations de l’OMS est fournie dans l’Encadré 1.
+1 Les orientations de l’OMS sur les acides gras polyinsaturés font actuellement l’objet d’une mise à jour.
+
+--- Page 9 ---
+5
+Recommandations de l’OMS
+1. L ’OMS recommande que l’apport en glucides provienne principalement de céréales complètes, de 
+légumes, de fruits et de légumineuses (recommandation forte ; toutes les personnes âgées de 2 ans 
+et plus sont concernées).
+2. Pour les adultes, l’OMS recommande une consommation d’au moins 400 g de fruits et légumes par 
+jour (recommandation forte).
+3. Pour les enfants et les adolescents, l’OMS suggère les quantités suivantes de fruits et légumes 
+(recommandation conditionnelle) :
+• 2 à 5 ans, au moins 250 g par jour
+• 6 à 9 ans, au moins 350 g par jour
+• 10 ans et plus, au moins 400 g par jour.
+4. Pour les adultes, l’OMS recommande un apport d’au moins 25 g par jour de fibres alimentaires 
+naturellement présentes dans les aliments ( recommandation forte).
+5. Pour les enfants et les adolescents, l’OMS suggère les quantités suivantes de fibres alimentaires 
+naturellement présentes dans les aliments ( recommandation conditionnelle) :
+• 2 à 5 ans, au moins 15 g par jour
+• 6 à 9 ans, au moins 21 g par jour
+• 10 ans et plus, au moins 25 g par jour.
+Justification et remarques
+On trouvera ci-après le raisonnement (justification) qui sous-tend la formulation des recommandations, 
+ainsi que des remarques destinées à situer les recommandations dans leur contexte et à faciliter leur 
+interprétation et leur mise en œuvre.
+Justification de la recommandation 1
+ ▶ La recommandation  1 est fondée sur des données probantes provenant de sept revues systématiques 
+qui ont évalué les effets d’une consommation plus élevée par rapport à une consommation plus faible 
+de céréales complètes, de fruits et légumes ou de légumineuses (18, 34–39). Ces revues systématiques 
+ont révélé qu’une consommation plus élevée de ces aliments réduisait le risque de mortalité toutes 
+causes confondues et de plusieurs MNT. Le degré de certitude global des données probantes pour la 
+recommandation 1 a été jugé modéré.
+Pour les adultes, les constatations à l’appui de la recommandation sont les suivantes  :
+  Les données probantes d’un degré de certitude globalement modéré provenaient d’une revue 
+systématique d’études d’observation prospectives établissant des associations entre une 
+consommation plus élevée de céréales complètes et une réduction du risque de mortalité toutes 
+causes confondues, de maladies cardiovasculaires, de cardiopathie ischémique, de diabète de 
+type 2 et de cancer colorectal (34).
+  Les données probantes d’un degré de certitude globalement modéré provenaient d’une revue 
+systématique d’études d’observation prospectives établissant des associations entre une 
+consommation plus élevée de fruits et légumes et une réduction du risque de mortalité toutes 
+causes confondues, de maladies cardiovasculaires, d’accident vasculaire cérébral, de cardiopathie 
+ischémique, de diabète de type 2 et de cancer (19).
+  Les données probantes d’un degré de certitude globalement modéré provenaient d’une revue 
+systématique d’études d’observation prospectives établissant des associations entre une 
+
+--- Page 10 ---
+6
+consommation plus élevée de légumineuses et une réduction du risque de maladies cardiovasculaires, 
+de cardiopathie ischémique et de diabète de type  2 (38, 39).
+Pour les enfants et les adolescents, les constatations à l’appui de la recommandation sont les suivantes :
+  Les preuves directes des effets sur la santé de la consommation de céréales complètes, de légumes, 
+de fruits et de légumineuses par les enfants et les adolescents sont limitées. Étant donné que les 
+avantages pour la santé de la consommation de ces aliments observés chez les adultes devraient 
+également s’appliquer aux enfants et aux adolescents, et qu’il est probable que les avantages 
+observés à l’âge adulte commencent à s’accumuler pendant l’enfance, la recommandation formulée 
+pour les enfants et les adolescents repose sur l’extrapolation des données disponibles pour les 
+adultes sans diminution de la force de la recommandation. Les données limitées provenant d’une 
+revue systématique d’études observationnelles prospectives sur l’apport en fibres alimentaires et 
+la consommation de céréales complètes, de légumes, de fruits et de légumineuses par les enfants 
+et les adolescents (40)  concordent avec celles observées chez les adultes. Les résultats des études 
+incluses dans cette revue ne se prêtaient pas à une méta-analyse. Bien que plusieurs études semblent  
+indiquer un bénéfice de la consommation de céréales complètes, de légumes, de fruits ou de 
+légumineuses en termes de poids corporel, de lipides sanguins et de contrôle de la glycémie, 
+les résultats de certaines études suggèrent qu’elle n’a aucun effet, et les résultats d’un très petit 
+nombre d’études suggèrent qu’une augmentation de la consommation de légumes entraîne une 
+augmentation du poids corporel (degré de certitude des données probantes pour tous les critères 
+de jugement : très faible).
+▶ La recommandation 1 a été jugée forte car on a observé de manière directe un bénéfice pour un certain 
+nombre de résultats critiques en matière de santé, et de manière indirecte un bénéfice pour les résultats 
+concernant les fibres, dont les principales sources alimentaires sont les céréales complètes, les légumes, 
+les fruits et les légumineuses. Bien que les données probantes aient été évaluées chez les adultes, elles 
+ont été considérées comme très pertinentes pour les enfants et les adolescents également. À l’exception 
+d’une légère augmentation du risque de cancer de la prostate associée à une consommation plus élevée 
+de céréales complètes (degré de certitude des données probantes : faible), on n’a identifié aucun effet
+indésirable ou autre facteur atténuant en défaveur de l’inclusion des céréales complètes, des légumes,
+des fruits et des légumineuses comme principales sources de glucides dans l’alimentation.
+Encadré 1. Force des recommandations de l’OMS
+Les recommandations de l’OMS peuvent être fortes  ou conditionnelles , en fonction d’un certain 
+nombre de facteurs, notamment la certitude globale des données scientifiques probantes, l’équilibre 
+entre les conséquences souhaitables et indésirables, et d’autres facteurs, comme indiqué ailleurs 
+dans le présent résumé.
+Les recommandations fortes sont les recommandations pour lesquelles le groupe d’élaboration des 
+lignes directrices de l’OMS est convaincu que les conséquences désirables découlant de la mise en 
+œuvre de la recommandation l’emportent sur les conséquences indésirables. Dans la plupart des cas, 
+les recommandations fortes peuvent être adoptées en tant que politiques.
+Les recommandations conditionnelles sont celles pour lesquelles le groupe d’élaboration des lignes 
+directrices de l’OMS n’est pas absolument certain que les conséquences souhaitables de la mise en 
+œuvre de la recommandation l’emportent sur les conséquences indésirables ou lorsque les bénéfices 
+nets prévus sont très faibles. Par conséquent, des discussions de fond entre les responsables de 
+l’élaboration des politiques pourraient être nécessaires avant l’adoption d’une recommandation 
+conditionnelle en tant que politique.
+Le raisonnement qui sous-tend la force des recommandations dans la présente ligne directrice est 
+fourni dans la justification des recommandations. Des informations supplémentaires sur l’évaluation 
+de la force des recommandations de l’OMS sont disponibles dans le WHO Handbook for guideline 
+development (manuel de l’OMS pour l’élaboration de lignes directrices) (31).
+
+--- Page 11 ---
+7
+Justification des recommandations 2 et 3
+▶ Les recommandations  2 et 3 sont fondées sur des données probantes d’un degré de certitude
+globalement modéré issues d’une revue systématique d’études d’observation prospectives menées
+chez des adultes qui ont évalué les effets sur la santé d’une consommation plus élevée par rapport
+à une consommation plus faible de fruits et légumes (19). La revue systématique a révélé qu’une
+consommation plus élevée de fruits et légumes était associée à une réduction du risque de mortalité
+toutes causes confondues, de maladies cardiovasculaires, d’accident vasculaire cérébral, de
+cardiopathie ischémique, de diabète de type  2 et de cancer.
+▶ Le choix du seuil d’au moins 400  g de fruits et légumes par jour repose sur la relation dose-réponse
+observée dans les études d’observation : le risque pour tous les critères de jugement sauf le cancer
+diminuait avec une consommation de fruits et légumes allant jusqu’à 800  g par jour, et plus la
+consommation était importante, plus le bénéfice était grand. Les données relatives à une consommation 
+supérieure à 800  g par jour étaient limitées. Bien que le bénéfice le plus important ait été observé
+avec une consommation de 800  g par jour, la réduction la plus forte du risque était associée à une
+consommation allant jusqu’à 400  g par jour, après quoi l’effet se stabilisait pour certains critères de
+jugement. En outre, une consommation supérieure à 400  g par jour peut être difficile à atteindre dans
+de nombreux contextes. Le seuil de 400  g par jour a donc été choisi comme le niveau minimal réalisable 
+offrant des avantages significatifs pour la santé.
+▶ Étant donné que les données probantes issues des études menées chez des enfants et des adolescents 
+sont insuffisantes pour formuler des recommandations quantitatives en termes de consommation
+pour cette population, et que les bénéfices pour la santé de la consommation de fruits et légumes
+observés dans les études menées chez des adultes devraient s’appliquer à toutes les tranches d’âge,
+les seuils de consommation pour les enfants et les adolescents ont été extrapolés à partir des valeurs 
+fixées pour les adultes, en fonction des différents niveaux d’apport énergétique à différents stades
+de l’enfance et de l’adolescence. Des données limitées issues d’une revue systématique d’études
+observationnelles prospectives menées chez des enfants et des adolescents semblent indiquer
+qu’une consommation plus élevée de fruits et légumes est généralement associée à une amélioration 
+du poids corporel, des lipides sanguins et du contrôle de la glycémie (degré de certitude des données 
+probantes pour tous les critères de jugement : très faible ) et n’ont mis en évidence aucun effet
+indésirable (40). Cela corrobore les niveaux recommandés de consommation de fruits et légumes
+établis pour les enfants.
+ ▶ La recommandation 2 a été jugée forte car on a observé un bénéfice pour un certain nombre de résultats
+critiques en matière de santé avec un large éventail de niveaux de consommation. La valeur minimale
+retenue pour la consommation de fruits et légumes était à la fois associée à un bénéfice significatif et
+à une quantité que de nombreuses personnes devraient pouvoir atteindre. On n’a identifié aucun effet
+indésirable ou autre facteur atténuant en défaveur d’une consommation d’au moins 400  g par jour de
+fruits et légumes.
+▶ Il a été décidé que la recommandation  3 serait conditionnelle car, bien que les bénéfices observés
+chez les adultes reposent sur des données solides et qu’ils devraient s’appliquer aux enfants et aux
+adolescents également, les valeurs proposées ont été calculées par extrapolation des valeurs fixées
+pour les adultes. Les valeurs étant basées à la fois sur des données extrapolées et sur des dépenses
+énergétiques moyennes de référence, on a adopté une approche prudente qui a conduit à une
+recommandation conditionnelle.
+Justification des recommandations 4 et 5
+▶ Les recommandations 4 et 5 sont fondées sur des données probantes d’un degré de certitude globale -
+ment modéré issues d’une revue systématique d’essais contrôlés randomisés et d’études d’observation
+prospectives menés chez des adultes qui ont évalué les effets sur la santé d’un apport plus élevé par rap-
+port à un apport plus faible en fibres alimentaires (34). Cette revue systématique a révélé qu’un apport
+plus élevé en fibres alimentaires diminuait les facteurs de risque d’obésité et de MNT et était associé à
+une réduction du risque de mortalité toutes causes confondues, de maladies cardiovasculaires, d’acci -
+dent vasculaire cérébral, de cardiopathie ischémique, de diabète de type 2 et de cancer.
+
+--- Page 12 ---
+8
+▶ Le seuil d’au moins 25  g par jour a été choisi sur la base de la relation dose-réponse entre l’apport en
+fibres alimentaires et la réduction du risque de plusieurs MNT et de mortalité observée dans des études 
+d’observation. Cette relation a été observée pour des apports allant jusqu’à 40 g par jour, mais le nombre 
+d’études portant sur des apports de 30  g ou plus par jour a commencé à diminuer. Les données relatives 
+à un apport supérieur à 40  g par jour étaient rares. Des études comparant des personnes ayant les plus
+faibles apports en fibres à des personnes ayant des apports croissants par plages de valeurs discrètes
+ont démontré que la plage associée aux plus grands bénéfices pour le plus grand nombre de critères de 
+jugement en matière de santé correspondait à un apport de 25  g à 29 g par jour.
+▶ Étant donné que les données probantes issues d’études menées chez des enfants et des adolescents
+sont insuffisantes pour permettre de formuler des recommandations quantitatives sur les apports
+pour les enfants, et que les avantages pour la santé de l’apport en fibres alimentaires observés dans les 
+études menées chez des adultes devraient s’appliquer à toutes les tranches d’âge, les apports pour les
+enfants et les adolescents sont extrapolés à partir des valeurs pour les adultes, en fonction des différents 
+niveaux d’apport et de dépense énergétiques à différents stades de l’enfance et de l’adolescence. Des
+données limitées issues d’une revue systématique d’études observationnelles prospectives menées
+chez des enfants et des adolescents semblent indiquer qu’un apport plus élevé en fibres alimentaires
+est généralement associé à une amélioration du poids corporel, des lipides sanguins et du contrôle de
+la glycémie (degré de certitude des données probantes pour tous les critères de jugement : très faible) et 
+n’ont mis en évidence aucun effet indésirable (40). Cela corrobore les niveaux recommandés de l’apport 
+en fibres alimentaires établis pour les enfants.
+ ▶ La recommandation 4 a été jugée forte car on a observé un bénéfice pour un certain nombre de résultats
+critiques en matière de santé avec un large éventail de niveaux de consommation. La valeur minimale
+retenue pour l’apport en fibres alimentaires était à la fois associée à un bénéfice significatif et à une quantité 
+que de nombreuses personnes devraient pouvoir atteindre. À l’exception d’un risque accru de cancer de
+l’endomètre (degré de certitude des données probantes : très faible), on n’a identifié aucun effet indésirable
+ou autre facteur atténuant en défaveur d’un apport en fibres alimentaires d’au moins 25 g par jour.
+▶ Il a été décidé que la recommandation  5 serait conditionnelle, car, bien que les bénéfices observés
+chez les adultes reposent sur des données solides et qu’ils devraient s’appliquer aux enfants et aux
+adolescents également, les valeurs proposées ont été calculées par extrapolation des valeurs fixées
+pour les adultes. Les valeurs étant basées à la fois sur des données extrapolées et sur des dépenses
+énergétiques moyennes de référence, on a adopté une approche prudente qui a conduit à une
+recommandation conditionnelle.
+Remarques
+▶ L ’un des objectifs initiaux de la mise à jour de la ligne directrice sur l’apport en glucides était de fournir
+des orientations sur la qualité des glucides. Après avoir examiné les données disponibles concernant
+les sources alimentaires de glucides et de fibres, la digestibilité de l’amidon et la réponse glycémique,
+telles que mesurées par l’indice glycémique et la charge glycémique, le sous-groupe du NUGAG sur
+l’alimentation et la santé a conclu que le moyen le plus efficace d’améliorer la qualité des glucides était de 
+fournir des orientations sur les fibres alimentaires et les sources alimentaires de glucides pour lesquels il 
+a été systématiquement démontré qu’ils avaient des effets bénéfiques importants sur la santé.
+▶ Cette ligne directrice fournit des orientations sur l’apport en fibres alimentaires et mettent également à 
+jour la recommandation antérieure de l’OMS sur la consommation de fruits et légumes (32). Elle n’a pas
+vocation à mettre à jour la fourchette précédemment publiée de l’apport en glucides en pourcentage
+de l’apport énergétique total, qui a été déterminé en grande partie par l’apport énergétique restant
+après la prise en compte des apports en graisses et en protéines alimentaires (32). Par conséquent,
+cette ligne directrice ne comprend pas de recommandations sur la quantité de glucides qui devrait
+être consommée  et il convient de continuer à déterminer l’apport en glucides en fonction des niveaux
+recommandés d’apports en protéines (32) et en graisses (49). Les résultats d’une méta-analyse de 2018
+suggèrent qu’un apport total en glucides compris dans une fourchette donnée serait compatible avec
+une alimentation saine (52) . Lorsqu’il représente environ 40  % à 70  % de l’apport énergétique total,
+l’apport en glucides est associé à un risque réduit de mortalité par rapport à un apport plus faible
+
+--- Page 13 ---
+9
+(<40 %) ou plus élevé (>70 %). Cela correspond en grande partie à la fourchette de l’apport en glucides 
+résultant des orientations actuelles sur l’apport en protéines (32) et des orientations récemment mises 
+à jour sur l’apport total en graisses (49) de l’OMS.
+▶ En plus des avantages procurés par les fibres alimentaires provenant des céréales complètes, des
+légumes, des fruits et des légumineuses, ces aliments peuvent également contenir d’autres composés
+qui ont été associés à des bénéfices en termes de santé (53–55) .
+▶ Les recommandations présentées dans cette ligne directrice couvrent tous les types de céréales
+complètes, de légumes, de fruits et de légumineuses, et sont accompagnées de mises en garde relatives 
+à la transformation et à la préparation précisées dans les remarques qui suivent. Dans la mesure du
+possible, il convient de consommer une diversité d’aliments parmi ces catégories.
+▶ Bien que les fruits et légumes frais constituent un bon choix quand ils sont disponibles, dans certains
+contextes, ils présentent un risque important de maladie d’origine alimentaire. Dans ces contextes, on
+peut réduire le risque de maladie d’origine alimentaire en choisissant des fruits et légumes que l’on peut 
+éplucher, laver abondamment à l’eau potable ou consommer cuits ou en conserve (56) .
+▶ Les recommandations concernant la consommation de fruits et légumes ne se limitent pas aux fruits et 
+légumes frais. Les données probantes issues des revues systématiques indiquent qu’un large éventail
+de fruits et légumes, qu’ils soient frais, cuits, congelés ou en conserve, sont bénéfiques pour la santé.
+Toutefois, un petit nombre d’études a mis en évidence une augmentation du risque de mortalité toutes 
+causes confondues et de MCV associée aux fruits en conserve. Les données spécifiques aux fruits secs et 
+aux jus de fruits dans les revues systématiques sont très limitées et les résultats ne sont pas homogènes ; 
+cependant, ces deux produits peuvent être des sources non négligeables de sucres, tout comme les
+concentrés de fruits et les sucres de fruits (sucres et sirops obtenus à partir de fruits entiers). Tous
+doivent donc être consommés conformément aux recommandations de l’OMS sur l’apport en sucres
+libres (15). De même, bien que l’on n’ait relevé aucune preuve spécifique aux légumes en conserve,
+certains d’entre eux contiennent du sodium ajouté et devraient donc être consommés conformément
+aux recommandations de l’OMS sur l’apport en sodium (47).
+▶ La méthode de préparation et le niveau de transformation doivent être pris en compte lors de la
+consommation de céréales complètes, de légumes, de fruits et de légumineuses, et doivent être
+compatibles avec les autres recommandations de l’OMS relatives aux macronutriments, comme indiqué 
+au point suivant. Par exemple, la friture et l’ajout de sauces ou de condiments peuvent augmenter
+notablement la quantité de graisses, de sucres ou de sel. Par conséquent, il convient de privilégier
+les aliments frais ou les aliments peu transformés ou modifiés au-delà du traitement nécessaire pour
+assurer la comestibilité, sans ajout de graisses, de sucres ou de sel.
+▶ Les céréales complètent contiennent les composants naturels du grain (son, germe et endosperme).
+Certains aliments transformés sont étiquetés avec l’appellation « céréales complètes » si ces trois
+composants du grain sont inclus, quel que soit le degré de transformation, et les produits hautement
+transformés étiquetés comme céréales complètes sont de plus en plus disponibles (p. ex. les produits
+contenant de la farine de céréales complètes moulues avec graisses, sucres ou sel ajoutés). Au vu des
+données disponibles suggérant que la structure naturelle des céréales complètes intactes contribue
+à leurs effets observés sur la santé (57–59), il convient de privilégier une transformation minimale des
+céréales complètes au-delà de ce qui est nécessaire pour assurer la comestibilité.
+ ▶ La source des fibres alimentaires dans les études de cohorte prospectives incluses dans les revues
+systématiques, sur lesquelles les recommandations 4 et 5 sont en grande partie fondées, est constituée
+des fibres naturellement présentes dans les aliments et non des fibres extraites ou synthétiques ajoutées 
+aux aliments ou consommées seules (p. ex. sous la forme de compléments, de gélules, de poudres).
+Étant donné que les données établissant qu’un apport en fibres extraites ou synthétiques entraîne une
+réduction du cholestérol total sont limitées, il est nécessaire de mener d’autres travaux de recherche pour 
+étudier les effets sur les maladies associés aux fibres extraites ou synthétiques avant de pouvoir tirer des
+conclusions sur leurs bénéfices potentiels en termes de santé. Par conséquent, ces recommandations
+portent spécifiquement sur les fibres alimentaires naturellement présentes dans les aliments.
+▶ Les aliments d’origine végétale —  y compris les céréales complètes, les légumes, les fruits et les
+légumineuses  — contiennent certains composés dont il a été démontré qu’ils inhibent l’absorption
+
+--- Page 14 ---
+10
+de certains nutriments, notamment des minéraux tels que le fer, le zinc et le calcium (60) . Ces 
+« antinutriments » comprennent les lectines, les oxalates, les phytates, les goitrogènes, les 
+phytoestrogènes, les tanins, les saponines et les glucosinolates, et nombre d’entre eux se sont 
+également avérés avoir des effets bénéfiques sur la santé sans rapport avec leur effet sur l’absorption 
+des nutriments. L ’ampleur des effets sur l’absorption des nutriments varie d’une personne à l’autre. 
+L ’effet inhibiteur n’est généralement observé qu’en cas d’apport très élevé et chez des personnes 
+présentant des carences nutritionnelles ; dans le cadre d’une alimentation adéquate et diversifiée, il 
+n’est généralement pas significatif. En outre, certaines méthodes simples de préparation, notamment 
+le trempage et le chauffage, et des méthodes plus avancées, comme la germination et la fermentation, 
+semblent réduire ce potentiel inhibiteur. Par conséquent, la plupart des gens peuvent généralement 
+consommer des céréales complètes, des légumes, des fruits et des légumineuses sans risque ou avec 
+un risque minime. Ceux qui ont des carences nutritionnelles ou qui courent un risque important de 
+carences nutritionnelles —  en particulier les enfants sous-alimentés et les personnes qui dépendent 
+fortement d’aliments contenant ces composés pour leur alimentation de base sans grande diversité 
+supplémentaire — auront éventuellement besoin d’adopter des comportements qui minimisent la 
+capacité de ces composés à inhiber l’absorption d’autres nutriments.
+▶ Ces recommandations ne concernent pas les enfants âgés de moins de 2  ans. Toutefois, les céréales
+complètes, les légumes, les fruits et les légumineuses peuvent constituer des sources saines de glucides 
+dans les aliments complémentaires consommés par les enfants âgés de 6 mois à 2 ans, et sont nettement 
+préférables aux aliments contenant des sucres libres. 1
+Mise en application des recommandations
+Les recommandations contenues dans la présente ligne directrice doivent être envisagées conjointement 
+avec les autres orientations de l’OMS en matière d’alimentation saine afin de guider une action politique et 
+des programmes d’intervention efficaces visant à promouvoir une alimentation et une nutrition saines et à 
+prévenir les MNT liées à l’alimentation.
+Une description détaillée des modalités de mise en œuvre des recommandations sur l’apport en glucides 
+sort du cadre de la présente ligne directrice ; toutefois, les décideurs et les administrateurs de programmes 
+peuvent s’appuyer sur ces recommandations pour envisager différentes mesures parmi lesquelles :
+▶ évaluer les apports actuels en fibres alimentaires et la consommation actuelle de fruits et légumes au
+sein de leurs populations par rapport aux valeurs de référence ;
+▶ élaborer des mesures politiques pour accroître la consommation de fibres alimentaires, de céréales
+complètes, de légumes, de fruits et de légumineuses, le cas échéant, grâce à une série d’interventions
+de santé publique, dont beaucoup sont déjà mises en œuvre par les pays, notamment :
+  l’étiquetage nutritionnel (c.-à-d. la déclaration nutritionnelle obligatoire) et des systèmes
+d’étiquetage sur le devant de l’emballage ;
+  des politiques fiscales (subventions) en faveur des aliments contenant des fibres alimentaires, des 
+céréales complètes, des légumes, des fruits et des légumineuses ;
+  l’éducation des consommateurs ; et
+▶ transposer les recommandations en directives alimentaires adaptées à la culture et au contexte qui
+tiennent compte des aliments disponibles et des habitudes alimentaires au niveau local.
+Fournir des recommandations alimentaires globales dépasse le cadre de cette ligne directrice, car de 
+telles recommandations doivent être fondées sur des objectifs alimentaires globaux qui couvrent tous les 
+nutriments nécessaires. Cependant, il est possible d’appliquer les recommandations présentées ici tout en 
+respectant les habitudes alimentaires nationales, car une grande variété de céréales complètes, de fruits, 
+de légumes et de légumineuses contenant des fibres alimentaires sont disponibles dans de nombreux pays.
+1 L ’OMS recommande que les nourrissons soient exclusivement nourris au sein pendant les six premiers mois de leur vie pour 
+leur assurer une croissance, un développement et une santé qui soient optimaux. Par la suite, pour répondre à l’évolution 
+de leurs besoins nutritionnels, les nourrissons doivent recevoir des aliments complémentaires sûrs et adéquats sur le plan 
+nutritionnel, tout en continuant à être allaités jusqu’à l’âge de 2  ans ou plus (61, 62).
+
+--- Page 15 ---
+11
+Références bibliographiques
+Les références pour lesquelles une URL est indiquée ont été consultées pour la dernière fois le 25  mai 2023.
+1. G lobal Health Observatory data. Noncommunicable diseases mortality and morbidity. Geneva: World 
+Health Organization; 2021 (https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/
+ncd-mortality ).
+2. A fshin A, Forouzanfar MH, Reitsma MB, Sur P , Estep K, Lee A, et al. Health effects of overweight and 
+obesity in 195 countries over 25 years. N Engl J Med. 2017;377(1):13–27.
+3. G lobal BMI Mortality Collaboration. Body-mass index and all-cause mortality: individual-participant- 
+data meta-analysis of 239 prospective studies in four continents. Lancet. 2016;388(10046):776–86.
+4. N CD Risk Factor Collaboration. Worldwide trends in body-mass index, underweight, overweight, and 
+obesity from 1975 to 2016: a pooled analysis of 2416 population-based measurement studies in 128.9 
+million children, adolescents, and adults. Lancet. 2017;390(10113):2627–42.
+5. P an XF, Yang J, Wen Y, Li N, Chen S, Pan A. Non-communicable diseases during the COVID-19 
+pandemic and beyond. Engineering (Beijing). 2021;7(7):899–902.
+6. N ikoloski Z, Alqunaibet AM, Alfawaz RA, Almudarra SS, Herbst CH, El-Saharty S, et al. Covid-19 and 
+non-communicable diseases: evidence from a systematic literature review. BMC Public Health. 
+2021;21(1):1068.
+7. G ao M, Piernas C, Astbury NM, Hippisley-Cox J, O’Rahilly S, Aveyard P , et al. Associations between 
+body-mass index and COVID-19 severity in 6.9 million people in England: a prospective, community- 
+based, cohort study. Lancet Diabetes Endocrinol. 2021;9(6):350–9.
+8. R esponding to noncommunicable diseases during and beyond the COVID-19 pandemic: a rapid 
+review. Geneva: World Health Organization & United Nations Development Programme; 2020 
+(https://apps.who.int/iris/handle/10665/334143).
+9. C ai Z, Yang Y, Zhang J. Obesity is associated with severe disease and mortality in patients with 
+coronavirus disease 2019 (COVID-19): a meta-analysis. BMC Public Health. 2021;21(1):1505.
+10. C ummings JH, Stephen AM. Carbohydrate terminology and classification. Eur J Clin Nutr. 
+2007;61(Suppl 1):S5–S18.
+11. E nglyst KN, Liu S, Englyst HN. Nutritional characterization and measurement of dietary 
+carbohydrates. Eur J Clin Nutr. 2007;61(Suppl 1):S19–S39.
+12. C ampos V, Tappy L, Bally L, Sievenpiper JL, Lê KA. Importance of carbohydrate quality: what does it 
+mean and how to measure it? J Nutr. 2022;152(5):1200–6.
+13. S chulz R, Slavin J. Perspective: defining carbohydrate quality for human health and environmental 
+sustainability. Adv Nutr. 2021;12(4):1108–21.
+14. S chwingshackl L, Bogensberger B, Hoffmann G. Diet quality as assessed by the Healthy Eating 
+Index, Alternate Healthy Eating Index, Dietary Approaches to Stop Hypertension score, and health 
+outcomes: an updated systematic review and meta-analysis of cohort studies. J Acad Nutr Diet. 
+2018;118(1):74-100.e11.
+15. G uideline: sugars intake for adults and children. Geneva: World Health Organization; 2015 
+(https://www.who.int/publications/i/item/9789241549028 ).
+
+--- Page 16 ---
+12
+16. K im Y, Je Y. Dietary fibre intake and mortality from cardiovascular disease and all cancers: a meta- 
+analysis of prospective cohort studies. Arch Cardiovasc Dis. 2016;109(1):39–54.
+17. I nterAct Consortium. Dietary fibre and incidence of type 2 diabetes in eight European countries: the 
+EPIC-InterAct Study and a meta-analysis of prospective studies. Diabetologia. 2015;58(7):1394–408.
+18. A une D, Keum N, Giovannucci E, Fadnes LT, Boffetta P , Greenwood DC, et al. Whole grain consumption 
+and risk of cardiovascular disease, cancer, and all cause and cause specific mortality: systematic 
+review and dose–response meta-analysis of prospective studies. BMJ. 2016;353:i2716.
+19. A une D, Giovannucci E, Boffetta P , Fadnes LT, Keum N, Norat T, et al. Fruit and vegetable intake and 
+the risk of cardiovascular disease, total cancer and all-cause mortality: a systematic review and 
+dose–response meta-analysis of prospective studies. Int J Epidemiol. 2017;46(3):1029–56.
+20. V iguiliouk E, Glenn AJ, Nishi SK, Chiavaroli L, Seider M, Khan T, et al. Associations between dietary 
+pulses alone or with other legumes and cardiometabolic disease outcomes: an umbrella review 
+and updated systematic review and meta-analysis of prospective cohort studies. Adv Nutr. 2019; 
+10(Suppl 4):S308–S319.
+21. M icha R, Khatibzadeh S, Shi P , Andrews KG, Engell RE, Mozaffarian D. Global, regional and national 
+consumption of major food groups in 1990 and 2010: a systematic analysis including 266 country- 
+specific nutrition surveys worldwide. BMJ Open. 2015;5(9):e008705.
+22. M eynier A, Chanson-Rollé A, Riou E. Main factors influencing whole grain consumption in children and 
+adults: a narrative review. Nutrients. 2020;12(8):2217.
+23. M iller KB. Review of whole grain and dietary fiber recommendations and intake levels in different 
+countries. Nutr Rev. 2020;78(Suppl 1):29–36.
+24. S tephen AM, Champ MM, Cloran SJ, Fleith M, van Lieshout L, Mejborn H, et al. Dietary fibre in Europe: 
+current state of knowledge on definitions, sources, recommendations, intakes and relationships to 
+health. Nutr Res Rev. 2017;30(2):149–90.
+25. T he global economy of pulses. Rome: Food and Agriculture Organization of the United Nations; 2019 
+(https://www.fao.org/documents/card/en/c/i7108en).
+26. M cGill CR, Fulgoni VL 3rd, Devareddy L. Ten-year trends in fiber and whole grain intakes and food 
+sources for the United States population: National Health and Nutrition Examination Survey 
+2001–2010. Nutrients. 2015;7(2):1119–30.
+27. M iller V, Yusuf S, Chow CK, Dehghan M, Corsi DJ, Lock K, et al. Availability, affordability, and 
+consumption of fruits and vegetables in 18 countries across income levels: findings from the 
+Prospective Urban Rural Epidemiology (PURE) study. Lancet Glob Health. 2016;4(10):e695–e703.
+28. Y u D, Zhao L, Zhao W. Status and trends in consumption of grains and dietary fiber among Chinese 
+adults (1982–2015). Nutr Rev. 2020;78(Suppl 1):43–53.
+29. D arfour-Oduro SA, Buchner DM, Andrade JE, Grigsby-Toussaint DS. A comparative study of fruit and 
+vegetable consumption and physical activity among adolescents in 49 low-and-middle-income 
+countries. Sci Rep. 2018;8(1):1623.
+30. F rank SM, Webster J, McKenzie B, Geldsetzer P , Manne-Goehler J, Andall-Brereton G, et al. 
+Consumption of fruits and vegetables among individuals 15 years and older in 28 low- and middle- 
+income countries. J Nutr. 2019;149(7):1252–9.
+31. W HO handbook for guideline development, second edition. Geneva: World Health Organization; 2014 
+(https://apps.who.int/iris/handle/10665/145714).
+32. D iet, nutrition and the prevention of chronic diseases: report of a WHO study group. Geneva: World 
+Health Organization; 1990 ( https://apps.who.int/iris/handle/10665/39426).
+33. D iet, nutrition and the prevention of chronic diseases: report of a Joint WHO/FAO expert consultation. 
+Geneva: World Health Organization; 2003 ( https://apps.who.int/iris/handle/10665/42665).
+
+--- Page 17 ---
+13
+34. R eynolds A, Mann J, Cummings J, Winter N, Mete E, Te Morenga L. Carbohydrate quality and human 
+health: a series of systematic reviews and meta-analyses. Lancet. 2019;393(10170):434–45.
+35. H alvorsrud K, Lewney J, Craig D, Moynihan PJ. Effects of starch on oral health: systematic review to 
+inform WHO guideline. J Dent Res. 2019;98(1):46–53.
+36. M ytton OT, Nnoaham K, Eyles H, Scarborough P , Ni Mhurchu C. Systematic review and meta-analysis 
+of the effect of increased vegetable and fruit consumption on body weight and energy intake. BMC 
+Public Health. 2014;14:886.
+37. M ytton OT, Nnoaham K, Eyles H, Scarborough P , Ni Mhurchu C. Erratum to: systematic review and 
+meta-analysis of the effect of increased vegetable and fruit consumption on body weight and energy 
+intake. BMC Public Health. 2017;17(1):662.
+38. A fshin A, Micha R, Khatibzadeh S, Mozaffarian D. Consumption of nuts and legumes and risk of 
+incident ischemic heart disease, stroke, and diabetes: a systematic review and meta-analysis. 
+Am J Clin Nutr. 2014;100(1):278–88.
+39. Ma rventano S, Izquierdo Pulido M, Sánchez-González C, Godos J, Speciani A, Galvano F, et al. Legume 
+consumption and CVD risk: a systematic review and meta-analysis. Public Health Nutr. 2017;20(2):245–54.
+40. R eynolds AN, Diep Pham HT, Montez J, Mann J. Dietary fibre intake in childhood or adolescence and 
+subsequent health outcomes: a systematic review of prospective observational studies. Diabetes 
+Obes Metab. 2020;22(12):2460–7.
+41. S chwingshackl L, Hoffmann G, Kalle-Uhlmann T, Arregui M, Buijsse B, Boeing H. Fruit and vegetable 
+consumption and changes in anthropometric variables in adult populations: a systematic review and 
+meta-analysis of prospective cohort studies. PloS One. 2015;10(10):e0140846.
+42. C hen JP , Chen GC, Wang XP , Qin L, Bai Y. Dietary fiber and metabolic syndrome: a meta-analysis and 
+review of related mechanisms. Nutrients. 2017;10(1):24.
+43. Ma ki KC, Palacios OM, Koecher K, Sawicki CM, Livingston KA, Bell M, et al. The relationship between 
+whole grain intake and body weight: results of meta-analyses of observational studies and 
+randomized controlled trials. Nutrients. 2019;11(6):1245.
+44. K im SJ, de Souza RJ, Choo VL, Ha V, Cozma AI, Chiavaroli L, et al. Effects of dietary pulse consumption 
+on body weight: a systematic review and meta-analysis of randomized controlled trials. Am J Clin 
+Nutr. 2016;103(5):1213–23.
+45. C hen K, Zhao Q, Li X, Zhao J, Li P , Lin S, et al. Dietary fiber intake and endometrial cancer risk: a 
+systematic review and meta-analysis. Nutrients. 2018;10(7):945.
+46. W ang RJ, Tang JE, Chen Y, Gao JG. Dietary fiber, whole grains, carbohydrate, glycemic index, and 
+glycemic load in relation to risk of prostate cancer. Onco Targets Ther. 2015;8:2415–26.
+47. G uideline: sodium intake for adults and children. Geneva: World Health Organization; 2012 
+(https://www.who.int/publications/i/item/9789241504836 ).
+48. G uideline: potassium intake for adults and children. Geneva: World Health Organization; 2012 
+(https://www.who.int/publications/i/item/9789241504829 ).
+49. T otal fat intake for the prevention of unhealthy weight gain in adults and children: WHO guideline. 
+Geneva: World Health Organization; 2023 ( https://www.who.int/publications/i/item/9789240073654 ).
+50. S aturated fatty acid and trans-fatty acid intake for adults and children: WHO guideline. Geneva: 
+World Health Organization; 2023 ( https://www.who.int/publications/i/item/9789240073630 ).
+51. U se of non-sugar sweeteners: WHO guideline. Geneva: World Health Organization; 2023 ( https://www.
+who.int/publications/i/item/9789240073616).
+52. S eidelmann SB, Claggett B, Cheng S, Henglin M, Shah A, Steffen LM, et al. Dietary carbohydrate 
+intake and mortality: a prospective cohort study and meta-analysis. Lancet Public Health. 
+2018;3(9):e419–e428.
+
+--- Page 18 ---
+14
+53. Y alcin H, Çapar TD. Bioactive compounds of fruits and vegetables. In: Yildiz F, Wiley RC, editors. 
+Minimally processed refrigerated fruits and vegetables. Boston, MA: Springer US; 2017:723–45.
+54. C ălinoiu LF, Vodnar DC. Whole grains and phenolic acids: a review on bioactivity, functionality, health 
+benefits and bioavailability. Nutrients. 2018;10(11):1615.
+55. S ingh B, Singh JP , Shevkani K, Singh N, Kaur A. Bioactive constituents in pulses and their health 
+benefits. J Food Sci Technol. 2017;54(4):858–70.
+56. F ive keys to safer food manual. Geneva: World Health Organization; 2006 ( https://apps.who.int/iris/ 
+handle/10665/43546).
+57. M usa-Veloso K, Noori D, Venditti C, Poon T, Johnson J, Harkness LS, et al. A systematic review 
+and meta-analysis of randomized controlled trials on the effects of oats and oat processing on 
+postprandial blood glucose and insulin responses. J Nutr. 2021;151(2):341–51.
+58. R eynolds AN, Mann J, Elbalshy M, Mete E, Robinson C, Oey I, et al. Wholegrain particle size influences 
+postprandial glycemia in type 2 diabetes: a randomized crossover study comparing four wholegrain 
+breads. Diabetes Care. 2020;43(2):476–9.
+59. Å berg S, Mann J, Neumann S, Ross AB, Reynolds AN. Whole-grain processing and glycemic control in 
+type 2 diabetes: a randomized crossover trial. Diabetes Care. 2020;43(8):1717–23.
+60. P etroski W, Minich DM. Is there such a thing as “anti-nutrients”? A narrative review of perceived 
+problematic plant compounds. Nutrients. 2020;12(10):2929.
+61. W HO recommendations on maternal and newborn care for a positive postnatal experience. Geneva: 
+World Health Organization; 2022 ( https://apps.who.int/iris/handle/10665/352658).
+62. G uiding principles for complementary feeding of the breastfed child. Washington, DC: Pan American 
+Health Organization; 2003 (https://iris.paho.org/handle/10665.2/752 ).
+
+--- Page 19 ---
+15
+Annexe 
+Calcul des valeurs pour les enfants
+Les niveaux recommandés d’apport en fibres alimentaires et de consommation de fruits et légumes pour 
+les enfants ont été extrapolés à partir des valeurs établies pour les adultes en réduisant (ou en augmentant, 
+dans le cas des enfants âgés de 10  a ns) les estimations de la dépense énergétique totale journalière (DETJ) 
+pour les enfants qui ont été calculées pour différentes tailles corporelles et différents niveaux d’activité 
+physique chez les filles comme chez les garçons. Les calculs ont été effectués à partir d’informations 
+provenant de la Consultation conjointe d’experts FAO/OMS/Université des Nations Unies sur les besoins 
+énergétiques humains qui s’est tenue en 2001 (1 ). La moyenne des valeurs de la DETJ pour les garçons et 
+pour les filles a été calculée afin d’obtenir une seule valeur pour chaque âge. En utilisant un apport moyen 
+de 2000 kcal/jour pour un adulte, et une consommation journalière de 25 g de fibres alimentaires et de 400 g 
+de fruits et légumes, on obtient 0,012 5 g de fibres et 0,2 g de fruits et légumes pour 1 kcal. Les moyennes des 
+valeurs ont été calculées pour les tranches d’âge utilisées dans les recommandations (2 à 5  ans, 6 à 9  ans) 
+et arrondies à des nombres entiers. Étant donné que la dépense énergétique moyenne chez les enfants et 
+les adolescents devient supérieure à la valeur établie pour les adultes à partir de l’âge de 10  ans, les valeurs 
+n’ont pas été extrapolées au-delà de cet âge. Les apports recommandés pour les enfants âgés de 10  a ns et 
+plus sont donc les mêmes que pour les adultes.
+Âge  
+(ans)
+DETJ 
+(kcal)
+Apport en fibres 
+(g/jour)
+Moyenne  
+(g/jour)
+Consommation 
+de fruits et 
+légumes (g/jour)
+Moyenne  
+(g/jour)
+2 1076 13,5
+2 à 5 ans : 15
+215
+2 à 5 ans : 250 
+3 1193 14,9 239
+4 1290 16,1 258
+5 1388 17,4 278
+6 1488 18,6
+6 à 9 ans : 21
+298
+6 à 9 ans : 350 
+7 1608 20,1 322
+8 1746 21,8 349
+9 1895 23,7 379
+10 2055 25,7 25 411 400
+Référence de l’annexe
+1. H uman energy requirements: Report of a Joint FAO/WHO/UNU Expert Consultation. Rome: Food and 
+Agriculture Organization of the United Nations; 2004 ( https://www.fao.org/publications/card/en/c/ 
+e1faed04-3a4c-558d-8ec4-76a1a7323dcc/,  accessed 1 January 2023. 
+
+--- Page 20 ---
+Pour plus d’information veuillez contacter :
+Département Nutrition et Sécurité Sanitaire des Aliments  
+Organisation mondiale de la Santé   
+Avenue Appia 20
+1211 Geneva 27
+Switzerland
+Email : nutrition@who.int 
+https://www.who.int/teams/nutrition-and-food-safety
