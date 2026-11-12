@@ -11,14 +11,14 @@
     "file": "DOC001_recommandations_alimentaires.pdf",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "Utilisation éducative et de recherche non commerciale sous conditions ; citation obligatoire ; licence ouverte non identifiée",
+    "license": "Licence non précisée sur la source consultée ; conditions de réutilisation à vérifier",
     "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes"
   },
   {
     "id": "DOC002",
     "title": "Les références nutritionnelles en vitamines et minéraux",
     "organization": "ANSES",
-    "publication_date": "2025-02-21",
+    "publication_date": null,
     "format": "HTML",
     "language": "fr",
     "pages": null,
@@ -26,7 +26,7 @@
     "file": "DOC002_references_nutritionnelles.html",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "Réutilisation soumise à autorisation préalable de l'ANSES ; respect de l'intégrité et mention de la source et de la date de mise à jour",
+    "license": "Licence non précisée dans le fichier HTML ; conditions de réutilisation à vérifier",
     "source_url": "https://www.anses.fr/fr/article/references-nutritionnelles-vitamines-mineraux"
   },
   {
@@ -56,7 +56,7 @@
     "file": "DOC004_recommandations_alimentaires_enfants.html",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "Droits de propriété intellectuelle détenus par Santé publique France et ses partenaires ; autorisation préalable nécessaire pour la reproduction",
+    "license": "Droits de propriété intellectuelle détenus par Santé publique France et ses partenaires ; reproduction totale ou partielle non autorisée sans autorisation ; mentions de droits à conserver",
     "source_url": "https://www.mangerbouger.fr/manger-mieux/a-tout-age-et-a-chaque-etape-de-la-vie/enfants-et-adolescents-de-4-a-17-ans/les-recommandations-alimentaires-pour-les-4-17-ans"
   },
   {
@@ -96,12 +96,12 @@
     "publication_date": "2019-12-23",
     "format": "PDF",
     "language": "fr",
-    "pages": null,
+    "pages": 53,
     "category": "Nutrition pendant la grossesse et l'allaitement",
     "file": "DOC007_avis_anses_alimentation_grossesse_allaitement.pdf",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "Conditions de réutilisation à vérifier",
+    "license": "Licence non précisée dans le PDF ; conditions de réutilisation à vérifier auprès de l’ANSES",
     "source_url": "https://www.anses.fr/fr/system/files/NUT2017SA0141.pdf"
   },
   {
@@ -123,7 +123,7 @@
     "id": "DOC009",
     "title": "50 petites astuces pour manger mieux et bouger plus",
     "organization": "Santé publique France",
-    "publication_date": null,
+    "publication_date": "2025",
     "format": "PDF",
     "language": "fr",
     "pages": 32,
@@ -131,7 +131,7 @@
     "file": "DOC009_50_astuces_manger_mieux.pdf",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "Conditions de réutilisation à vérifier",
+    "license": "Conditions de réutilisation à vérifier auprès de Santé publique France",
     "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/50-petites-astuces-pour-manger-mieux-et-bouger-plus"
   },
   {
@@ -146,7 +146,7 @@
     "file": "DOC010_nutriscore.pdf",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "Conditions de réutilisation à vérifier",
+    "license": "Conditions de réutilisation à vérifier auprès de Santé publique France",
     "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/le-nutri-score-pour-mieux-manger-en-un-coup-doeil"
   },
   {
@@ -161,22 +161,22 @@
     "file": "DOC011_diversification_alimentaire_enfant.pdf",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "Conditions de réutilisation à vérifier",
+    "license": "Conditions de réutilisation à vérifier auprès de Santé publique France",
     "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/pas-a-pas-votre-enfant-mange-comme-un-grand"
   },
   {
     "id": "DOC012",
     "title": "Cinq clefs pour des aliments plus sûrs : manuel",
     "organization": "Organisation mondiale de la Santé (OMS)",
-    "publication_date": "2006",
+    "publication_date": "2007",
     "format": "PDF",
     "language": "fr",
-    "pages": 28,
+    "pages": 32,
     "category": "Sécurité sanitaire des aliments",
     "file": "DOC012_cinq_cles_aliments_plus_surs.pdf",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "Conditions de réutilisation à vérifier",
+    "license": "Tous droits réservés ; conditions de réutilisation à vérifier auprès de l’OMS",
     "source_url": "https://www.who.int/fr/publications-detail/9789241594639"
   },
   {
@@ -201,28 +201,28 @@
     "publication_date": "2023",
     "format": "PDF",
     "language": "fr",
-    "pages": null,
+    "pages": 20,
     "category": "Apports en glucides",
     "file": "DOC014_apports_glucides_adultes_enfants.pdf",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "CC BY-NC-SA 3.0 IGO ; usage non commercial, attribution obligatoire et partage des adaptations sous la même licence ou une licence équivalente",
+    "license": "CC BY-NC-SA 3.0 IGO (attribution, usage non commercial et partage dans les mêmes conditions)",
     "source_url": "https://www.who.int/fr/publications/b/70889"
   },
   {
     "id": "DOC015",
     "title": "Favoriser la santé et le développement des enfants grâce à une alimentation attentive à leurs besoins : note thématique",
     "organization": "Organisation mondiale de la Santé (OMS) et UNICEF",
-    "publication_date": "2023-05-17",
+    "publication_date": "2026",
     "format": "PDF",
     "language": "fr",
-    "pages": 15,
+    "pages": 16,
     "category": "Nutrition maternelle et infantile",
     "file": "DOC015_alimentation_attentive_enfants.pdf",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "Conditions de réutilisation à vérifier",
-    "source_url": "https://www.who.int/fr/publications/i/item/9789240070301"
+    "license": "CC BY-NC-SA 3.0 IGO (attribution, usage non commercial et partage dans les mêmes conditions)",
+    "source_url": "https://www.who.int/fr/publications/b/68406"
   },
   {
     "id": "DOC016",
@@ -231,12 +231,12 @@
     "publication_date": "2024",
     "format": "PDF",
     "language": "en",
-    "pages": null,
+    "pages": 23,
     "category": "Définition et principes d'une alimentation saine",
     "file": "DOC016_healthy_diets_FAO_OMS.pdf",
     "extraction_test": true,
     "extraction_status": "success",
-    "license": "CC BY-NC-SA 3.0 IGO ; conditions exactes à confirmer dans la publication",
+    "license": "CC BY-NC-SA 3.0 IGO (attribution, usage non commercial et partage dans les mêmes conditions)",
     "source_url": "https://www.who.int/publications/b/76012"
   },
   {
@@ -246,14 +246,62 @@
     "publication_date": "2021",
     "format": "PDF",
     "language": "fr",
-    "pages": null,
+    "pages": 10,
     "category": "Systèmes alimentaires et santé",
     "file": "DOC017_systemes_alimentaires_sante.pdf",
     "extraction_test": true,
     "extraction_status": "success",
     "extraction_notes": "Extraction OCR vérifiée : début et fin du document lisibles. Quelques éléments graphiques peuvent ne pas être extraits.",
-    "license": "CC BY-NC-SA 3.0 IGO",
+    "license": "CC BY-NC-SA 3.0 IGO (attribution, usage non commercial et partage dans les mêmes conditions)",
     "source_url": "https://www.who.int/fr/publications/b/57631",
     "extraction_method": "pymupdf4llm_rapidocr"
+  },
+  {
+    "id": "DOC018",
+    "title": "Apport en prot?ines : consommation, qualit?, besoins et recommandations",
+    "organization": "Agence fran?aise de s?curit? sanitaire des aliments (Afssa)",
+    "publication_date": "2007",
+    "format": "PDF",
+    "language": "fr",
+    "pages": 461,
+    "category": "Prot?ines et besoins nutritionnels",
+    "file": "DOC018_apport_proteines_anses.pdf",
+    "extraction_test": true,
+    "extraction_status": "success",
+    "extraction_notes": "Extraction pypdf v?rifi?e : 461 pages, d?but et fin lisibles, aucun caract?re de remplacement d?tect?. Document scientifique historique.",
+    "license": "Conditions de r?utilisation ? v?rifier aupr?s de l?ANSES",
+    "source_url": "https://www.anses.fr/fr/system/files/NUT-Ra-Proteines.pdf"
+  },
+  {
+    "id": "DOC019",
+    "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+    "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+    "publication_date": "2017-01",
+    "format": "PDF",
+    "language": "fr",
+    "pages": 280,
+    "category": "Recommandations alimentaires et rep?res nutritionnels",
+    "file": "DOC019_reperes_alimentaires_anses.pdf",
+    "extraction_test": true,
+    "extraction_status": "success",
+    "extraction_notes": "Extraction pypdf v?rifi?e : 280 pages, d?but et fin lisibles, aucun caract?re de remplacement d?tect?.",
+    "license": "Conditions de r?utilisation ? v?rifier aupr?s de l?ANSES",
+    "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf"
+  },
+  {
+    "id": "DOC020",
+    "title": "Le guide Manger-Bouger pour les parents d’enfants de 4 à 11 ans",
+    "organization": "Santé publique France",
+    "publication_date": "2024-08-30",
+    "format": "PDF",
+    "language": "fr",
+    "pages": 40,
+    "category": "Alimentation et recommandations nutritionnelles des enfants",
+    "file": "DOC020_guide_alimentation_enfants_4_11_ans.pdf",
+    "extraction_test": true,
+    "extraction_status": "success",
+    "extraction_notes": "Extraction pypdf vérifiée : 40 pages, 45272 caractères, début et fin lisibles, aucun caractère de remplacement détecté.",
+    "license": "Conditions de réutilisation à vérifier auprès de Santé publique France",
+    "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/le-guide-manger-bouger-pour-les-parents-denfants-de-4-a-11-ans"
   }
 ]
