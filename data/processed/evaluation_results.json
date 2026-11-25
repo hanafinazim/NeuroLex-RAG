@@ -1,0 +1,1085 @@
+{
+  "date": "2026-11-25T18:23:22.446977",
+  "total_questions": 10,
+  "successful_requests": 10,
+  "expected_documents_found": 9,
+  "retrieval_rate_percent": 90.0,
+  "results": [
+    {
+      "id": "Q01",
+      "question": "Quelles sont les recommandations alimentaires générales destinées aux adultes ?",
+      "expected_document": "DOC001",
+      "retrieved_documents": [
+        "DOC001",
+        "DOC010",
+        "DOC005",
+        "DOC014",
+        "DOC019",
+        "DOC018",
+        "DOC006"
+      ],
+      "expected_document_found": true,
+      "answer": "Voici les recommandations alimentaires générales destinées aux adultes tirées du contexte fourni :\n\n1. **Pratiquer la préparation à domicile** :\n   - Privilégiez la préparation à domicile des repas, en privilégiant la variété et en prenant le temps de manger et de déguster.\n\n2. **Éviter les aliments raffinés** :\n   - Les pains aux céréales, les pâtes semi-complètes ou le riz semi-complet sont de bonnes alternatives aux produits raffinés.\n   - Si possible, privilégiez les féculents bio.\n\n3. **Consommation de poisson** :\n   - Deux fois par semaine.\n\n4. **Nutri-Score** :\n   - Utilisez le Nutri-Score pour mieux manger en un coup d'œil. Les produits de meilleure qualité nutritionnelle sont ceux qui ont un bon score.\n\n5. **Aliments sains** :\n   - Les aliments doivent être sûrs.\n   - Les aliments sains doivent être basés sur les quatre principes fondamentaux suivants : suffisance, équilibre, modération et diversité.\n   - Les aliments sains peuvent être consommés de manière plus favorable à la santé en suivant les recommandations alimentaires au dos de cette brochure.\n\n6. **Apport en glucides** :\n   - L'OMS recommande que l'apport en glucides provienne principalement de céréales complètes, de légumes, de fruits et de légumineuses.\n   - Pour les adultes, l'OMS recommande une consommation d'au moins 400 g de fruits et légumes par jour.\n\n7. **Consommation de protéines** :\n   - Les aliments pour bébés destinés aux nourrissons et aux enfants en bas âge.\n   - Aliments destinés à être utilisés dans les régimes hypocaloriques destinés à la perte de poids.\n   - Aliments diététiques destinés à des fins médicales spéciales.\n   - Aliments adaptés à une dépense musculaire intense, surtout pour les sportifs.\n   - Aliments destinés à des personnes affectées d'un métabolisme.\n\n8. **",
+      "sources": [
+        {
+          "chunk_id": "DOC001_CH00291",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 32,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.24495768547058105
+        },
+        {
+          "chunk_id": "DOC001_CH00304",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 34,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.26893866062164307
+        },
+        {
+          "chunk_id": "DOC010_CH00006",
+          "document_id": "DOC010",
+          "title": "Le Nutri-Score pour mieux manger en un coup d'œil",
+          "organization": "Santé publique France",
+          "page": 4,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/le-nutri-score-pour-mieux-manger-en-un-coup-doeil",
+          "distance": 0.27285975217819214
+        },
+        {
+          "chunk_id": "DOC005_CH00003",
+          "document_id": "DOC005",
+          "title": "Alimentation saine",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": -1,
+          "source_url": "https://www.who.int/fr/news-room/fact-sheets/detail/healthy-diet",
+          "distance": 0.3112272620201111
+        },
+        {
+          "chunk_id": "DOC014_CH00084",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 9,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.3117583990097046
+        },
+        {
+          "chunk_id": "DOC001_CH00071",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 9,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.3137231469154358
+        },
+        {
+          "chunk_id": "DOC014_CH00160",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 14,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.32264095544815063
+        },
+        {
+          "chunk_id": "DOC019_CH00597",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 59,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.32288169860839844
+        },
+        {
+          "chunk_id": "DOC018_CH02945",
+          "document_id": "DOC018",
+          "title": "Apport en prot?ines : consommation, qualit?, besoins et recommandations",
+          "organization": "Agence fran?aise de s?curit? sanitaire des aliments (Afssa)",
+          "page": 236,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT-Ra-Proteines.pdf",
+          "distance": 0.3265678286552429
+        },
+        {
+          "chunk_id": "DOC006_CH00066",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 11,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.3279109001159668
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q02",
+      "question": "Quelles recommandations sont formulées concernant la consommation de fruits et légumes chez les adultes ?",
+      "expected_document": "DOC001",
+      "retrieved_documents": [
+        "DOC014",
+        "DOC001",
+        "DOC016",
+        "DOC009",
+        "DOC006"
+      ],
+      "expected_document_found": true,
+      "answer": "Voici les recommandations formulées concernant la consommation de fruits et légumes chez les adultes, basées sur les documents fournis :\n\n1. **Recommandation principale** :\n   - Au moins 5 fruits et légumes par jour, par exemple 3 portions de légumes et 2 fruits.\n\n2. **Quantités recommandées pour les adultes** :\n   - **2 à 5 ans** : Au moins 250 grammes par jour\n   - **6 à 9 ans** : Au moins 350 grammes par jour\n   - **10 ans et plus** : Au moins 400 grammes par jour\n\n3. **Autres recommandations** :\n   - Les aliments bio sont encouragés.\n   - Les légumes secs comme lentilles, haricots, pois chiches sont recommandés.\n   - Les fruits à coque comme les noix, noisettes, amandes et pistaches non salées sont recommandés.\n   - Les fruits et légumes frais, surgelés ou en conserve sont tous bénéfiques pour la santé.\n   - Les légumineuses, noix et graines, céréales complètes et viande transformée sont également recommandés.\n\n4. **Autres conseils généraux** :\n   - Privilégier la variété et le plaisir dans la consommation.\n   - Favoriser la préparation à la maison.\n   - Consommer des aliments bio.\n   - Limiter la consommation de sucre et de graisses saturées.\n   - Limiter la consommation de viande transformée.\n\n5. **Consommation de fruits et légumes chez les enfants** :\n   - Les enfants de 2 à 5 ans doivent consommer au moins 250 grammes de fruits et légumes par jour.\n   - Les enfants de 6 à 9 ans doivent consommer au moins 350 grammes de fruits et légumes par jour.\n   - Les enfants de 10 ans et plus doivent consommer au moins 400 grammes de fruits et légumes par jour.\n\nIl est important de noter que ces recommandations sont formulées pour les adultes, et il est recommandé de ne pas appliquer directement ces recommandations pour les enfants sans vérifier les spécificités de leur",
+      "sources": [
+        {
+          "chunk_id": "DOC014_CH00143",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 13,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.1812659502029419
+        },
+        {
+          "chunk_id": "DOC001_CH00296",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 33,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.22290629148483276
+        },
+        {
+          "chunk_id": "DOC001_CH00291",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 32,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.2772614359855652
+        },
+        {
+          "chunk_id": "DOC001_CH00293",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 32,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.28395694494247437
+        },
+        {
+          "chunk_id": "DOC014_CH00085",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 9,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.28443658351898193
+        },
+        {
+          "chunk_id": "DOC014_CH00081",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 8,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.28459250926971436
+        },
+        {
+          "chunk_id": "DOC016_CH00139",
+          "document_id": "DOC016",
+          "title": "What are healthy diets? Joint statement by the Food and Agriculture Organization of the United Nations and the World Health Organization",
+          "organization": "FAO et Organisation mondiale de la Santé (OMS)",
+          "page": 20,
+          "source_url": "https://www.who.int/publications/b/76012",
+          "distance": 0.3003838062286377
+        },
+        {
+          "chunk_id": "DOC009_CH00043",
+          "document_id": "DOC009",
+          "title": "50 petites astuces pour manger mieux et bouger plus",
+          "organization": "Santé publique France",
+          "page": 19,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/50-petites-astuces-pour-manger-mieux-et-bouger-plus",
+          "distance": 0.3189730644226074
+        },
+        {
+          "chunk_id": "DOC006_CH00306",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 39,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.3351520299911499
+        },
+        {
+          "chunk_id": "DOC009_CH00015",
+          "document_id": "DOC009",
+          "title": "50 petites astuces pour manger mieux et bouger plus",
+          "organization": "Santé publique France",
+          "page": 8,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/50-petites-astuces-pour-manger-mieux-et-bouger-plus",
+          "distance": 0.3387708067893982
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q03",
+      "question": "Qu'est-ce qu'une référence nutritionnelle et à quoi sert-elle ?",
+      "expected_document": "DOC002",
+      "retrieved_documents": [
+        "DOC019",
+        "DOC018",
+        "DOC002",
+        "DOC007",
+        "DOC014"
+      ],
+      "expected_document_found": true,
+      "answer": "Une référence nutritionnelle est un concept utilisé dans le domaine de la nutrition pour définir des valeurs d'apports alimentaires en nutriments. Elle peut varier en fonction de l'âge, du sexe et du niveau d'activité physique. Voici les différents types de références nutritionnelles mentionnés dans le contexte :\n\n1. **Besoins Nutritionnels Mêmes (BNM)**\n   - C'est le niveau de consommation de nutriments nécessaire pour maintenir la santé et le bien-être.\n\n2. **Références Nutritionnelles pour la Population (RNP)**\n   - C'est le niveau de consommation de nutriments recommandé pour la majorité de la population.\n\n3. **Apports Satisfaisants (AS)**\n   - C'est le niveau de consommation de nutriments qui est suffisant pour satisfaire les besoins de la majorité de la population.\n\n4. **Intervalle de Référence (IR)**\n   - C'est un intervalle de consommation de nutriments qui est considéré comme adéquat pour la majorité de la population.\n\n5. **Limite Supérieure de Sécurité (LSS)**\n   - C'est le niveau de consommation de nutriments qui est considéré comme sûr pour la majorité de la population.\n\n6. **Repère Alimentaire**\n   - C'est un niveau de consommation d'un aliment ou d'un groupe d'aliments qui est favorable à la santé.\n\nVoici un exemple de référence nutritionnelle pour un adulte et un enfant :\n\n**Adulte :**\n- **Apport Satisfaisant en Protéines (ASp) :** 0,8 g de protéines par kg de poids corporel pour les adultes en bonne santé.\n- **Référence Nutritionnelle pour la Population en Protéines (RNPp) :** 0,62 g de protéines par kg de poids corporel pour les adultes en bonne santé.\n\n**Enfant :**\n- **Référence Nutritionnelle pour la Population en Protéines (RNPp) :** 0,5 g de protéines par kg de poids corporel pour les enfants de 4 à 8 ans.\n- **Apport Satisfaisant en Protéines (",
+      "sources": [
+        {
+          "chunk_id": "DOC019_CH01048",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 113,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.1622040867805481
+        },
+        {
+          "chunk_id": "DOC019_CH00121",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 15,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.2649557590484619
+        },
+        {
+          "chunk_id": "DOC019_CH01038",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 113,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.28709739446640015
+        },
+        {
+          "chunk_id": "DOC018_CH03794",
+          "document_id": "DOC018",
+          "title": "Apport en prot?ines : consommation, qualit?, besoins et recommandations",
+          "organization": "Agence fran?aise de s?curit? sanitaire des aliments (Afssa)",
+          "page": 306,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT-Ra-Proteines.pdf",
+          "distance": 0.28898054361343384
+        },
+        {
+          "chunk_id": "DOC002_CH00005",
+          "document_id": "DOC002",
+          "title": "Les références nutritionnelles en vitamines et minéraux",
+          "organization": "ANSES",
+          "page": -1,
+          "source_url": "https://www.anses.fr/fr/article/references-nutritionnelles-vitamines-mineraux",
+          "distance": 0.3087958097457886
+        },
+        {
+          "chunk_id": "DOC018_CH03825",
+          "document_id": "DOC018",
+          "title": "Apport en prot?ines : consommation, qualit?, besoins et recommandations",
+          "organization": "Agence fran?aise de s?curit? sanitaire des aliments (Afssa)",
+          "page": 307,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT-Ra-Proteines.pdf",
+          "distance": 0.3093153238296509
+        },
+        {
+          "chunk_id": "DOC002_CH00001",
+          "document_id": "DOC002",
+          "title": "Les références nutritionnelles en vitamines et minéraux",
+          "organization": "ANSES",
+          "page": -1,
+          "source_url": "https://www.anses.fr/fr/article/references-nutritionnelles-vitamines-mineraux",
+          "distance": 0.3173680305480957
+        },
+        {
+          "chunk_id": "DOC018_CH03499",
+          "document_id": "DOC018",
+          "title": "Apport en prot?ines : consommation, qualit?, besoins et recommandations",
+          "organization": "Agence fran?aise de s?curit? sanitaire des aliments (Afssa)",
+          "page": 280,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT-Ra-Proteines.pdf",
+          "distance": 0.3180345296859741
+        },
+        {
+          "chunk_id": "DOC007_CH00379",
+          "document_id": "DOC007",
+          "title": "Actualisation des repères alimentaires du PNNS pour les femmes enceintes ou allaitantes",
+          "organization": "ANSES",
+          "page": 35,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT2017SA0141.pdf",
+          "distance": 0.333492636680603
+        },
+        {
+          "chunk_id": "DOC014_CH00082",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 8,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.3464468717575073
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q04",
+      "question": "Quels sont les différents types de références nutritionnelles présentés par l'ANSES ?",
+      "expected_document": "DOC002",
+      "retrieved_documents": [
+        "DOC019",
+        "DOC018",
+        "DOC002",
+        "DOC014",
+        "DOC003",
+        "DOC006"
+      ],
+      "expected_document_found": true,
+      "answer": "Selon les informations fournies dans les documents, l'ANSES a identifié différents types de références nutritionnelles. Voici les principaux types de références nutritionnelles présentés par l'ANSES :\n\n1. **Références nutritionnelles pour la population** : Ces références sont basées sur les apports nutritionnels moyens observés en population. Elles servent de référence pour les recommandations nutritionnelles.\n\n2. **Références nutritionnelles pour les apports satisfaisants** : Ces références sont utilisées pour définir les apports nutritionnels qui peuvent être considérés comme satisfaisants pour la santé.\n\n3. **Références nutritionnelles basées sur le besoin nutritionnel moyen** : Ces références sont basées sur les apports nutritionnels nécessaires pour maintenir un état de santé optimal.\n\n4. **Références nutritionnelles basées sur les apports de protéines** : Ces références sont basées sur les apports en protéines recommandés, en référence aux tables de composition nutri tionnelle des aliments du Ciqual (Afssa) et au logiciel Régal Micro®.\n\n5. **Références nutritionnelles basées sur les apports de lipides** : Ces références sont basées sur les apports en lipides recommandés, en référence aux recommandations en protéines (Afssa 2007) et en lipides (ANSES 2011b).\n\n6. **Références nutritionnelles basées sur les apports de glucides** : Ces références sont basées sur les apports en glucides recommandés, en référence aux recommandations de l'OMS pour l'alimentation saine.\n\n7. **Références nutritionnelles basées sur les apports de sucres** : Ces références sont basées sur les apports en sucres recommandés, en référence aux recommandations de l'OMS pour l'alimentation saine.\n\n8. **Références nutritionnelles basées sur les apports de graisses** : Ces références sont basées sur les apports en graisses recommandés, en référence aux recommandations de l'OMS pour l'alimentation saine.\n\n9.",
+      "sources": [
+        {
+          "chunk_id": "DOC019_CH01048",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 113,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.15492308139801025
+        },
+        {
+          "chunk_id": "DOC019_CH00121",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 15,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.2227059006690979
+        },
+        {
+          "chunk_id": "DOC019_CH00160",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 19,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.240081787109375
+        },
+        {
+          "chunk_id": "DOC018_CH00904",
+          "document_id": "DOC018",
+          "title": "Apport en prot?ines : consommation, qualit?, besoins et recommandations",
+          "organization": "Agence fran?aise de s?curit? sanitaire des aliments (Afssa)",
+          "page": 70,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT-Ra-Proteines.pdf",
+          "distance": 0.26402878761291504
+        },
+        {
+          "chunk_id": "DOC018_CH03499",
+          "document_id": "DOC018",
+          "title": "Apport en prot?ines : consommation, qualit?, besoins et recommandations",
+          "organization": "Agence fran?aise de s?curit? sanitaire des aliments (Afssa)",
+          "page": 280,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT-Ra-Proteines.pdf",
+          "distance": 0.27370011806488037
+        },
+        {
+          "chunk_id": "DOC018_CH03495",
+          "document_id": "DOC018",
+          "title": "Apport en prot?ines : consommation, qualit?, besoins et recommandations",
+          "organization": "Agence fran?aise de s?curit? sanitaire des aliments (Afssa)",
+          "page": 279,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT-Ra-Proteines.pdf",
+          "distance": 0.27582859992980957
+        },
+        {
+          "chunk_id": "DOC002_CH00005",
+          "document_id": "DOC002",
+          "title": "Les références nutritionnelles en vitamines et minéraux",
+          "organization": "ANSES",
+          "page": -1,
+          "source_url": "https://www.anses.fr/fr/article/references-nutritionnelles-vitamines-mineraux",
+          "distance": 0.27856695652008057
+        },
+        {
+          "chunk_id": "DOC014_CH00082",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 8,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.2944345474243164
+        },
+        {
+          "chunk_id": "DOC003_CH01026",
+          "document_id": "DOC003",
+          "title": "Programme de travail 2024",
+          "organization": "ANSES",
+          "page": 104,
+          "source_url": "https://www.anses.fr/fr/system/files/Programme-de-travail-Anses-2024.pdf",
+          "distance": 0.29706668853759766
+        },
+        {
+          "chunk_id": "DOC006_CH00072",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 12,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.29819077253341675
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q05",
+      "question": "Quelles recommandations alimentaires sont formulées pour les enfants et les adolescents de 4 à 17 ans ?",
+      "expected_document": "DOC004",
+      "retrieved_documents": [
+        "DOC004",
+        "DOC015",
+        "DOC005",
+        "DOC014",
+        "DOC011",
+        "DOC020"
+      ],
+      "expected_document_found": true,
+      "answer": "Voici les recommandations alimentaires formulées pour les enfants et adolescents de 4 à 17 ans, basées sur les informations fournies dans les documents :\n\n1. Portions en fonction de l'âge :\n   - De 4 à 11 ans : Les portions s'adaptent à l'âge de votre enfant. Les portions augmentent progressivement.\n   - De 12 ans et plus : Les portions sont adaptées au stade de développement et aux besoins nutritionnels de l'enfant.\n\n2. Aliments à consommer :\n   - Fruits et légumes : À tout âge, servez une portion et resservez selon l'appétit.\n   - Légumes secs : À tout âge.\n   - Produits céréaliers complets ou semi-complets : À tout âge.\n   - Poisson, volaille et viandes : À partir de 11 ans, limitez les viandes hors volaille à 500 g maximum.\n   - Oeufs : À tout âge.\n   - Charcuterie : À tout âge.\n   - Produits laitiers : À tout âge, sauf si votre enfant a déjà goûté à l’âge de 6 mois.\n\n3. Aliments à limiter :\n   - Aliments gras, sucrés, salés et ultra-transformés : Limitez leur consommation.\n   - Pâtes à tartiner : À tout âge.\n   - Gâteaux, chocolat, crèmes dessert, certaines céréales du petit déjeuner : À tout âge, surtout celles qui ciblent les enfants.\n   - Glaces : À tout âge.\n   - Biscuits apéritifs : À tout âge.\n   - Plats préparés du commerce : À tout âge.\n\n4. Boissons :\n   - Boire de l’eau à volonté.\n   - Limiter les boissons sucrées : sodas, jus de fruits, sirops, boissons aux fruits.\n\n5. Adaptation des portions :\n   - Les portions sont adaptées en fonction de l'âge et du stade de développement de l'enfant.\n   - Les repas sont progressivement augmentés en fonction de l'âge de l'enfant (de 6 à 8 mois à",
+      "sources": [
+        {
+          "chunk_id": "DOC004_CH00001",
+          "document_id": "DOC004",
+          "title": "Les recommandations alimentaires pour les 4-17 ans",
+          "organization": "Santé publique France (Manger Bouger)",
+          "page": -1,
+          "source_url": "https://www.mangerbouger.fr/manger-mieux/a-tout-age-et-a-chaque-etape-de-la-vie/enfants-et-adolescents-de-4-a-17-ans/les-recommandations-alimentaires-pour-les-4-17-ans",
+          "distance": 0.17288196086883545
+        },
+        {
+          "chunk_id": "DOC015_CH00027",
+          "document_id": "DOC015",
+          "title": "Favoriser la santé et le développement des enfants grâce à une alimentation attentive à leurs besoins : note thématique",
+          "organization": "Organisation mondiale de la Santé (OMS) et UNICEF",
+          "page": 3,
+          "source_url": "https://www.who.int/fr/publications/b/68406",
+          "distance": 0.21132642030715942
+        },
+        {
+          "chunk_id": "DOC005_CH00003",
+          "document_id": "DOC005",
+          "title": "Alimentation saine",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": -1,
+          "source_url": "https://www.who.int/fr/news-room/fact-sheets/detail/healthy-diet",
+          "distance": 0.23395991325378418
+        },
+        {
+          "chunk_id": "DOC014_CH00160",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 14,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.23799288272857666
+        },
+        {
+          "chunk_id": "DOC015_CH00055",
+          "document_id": "DOC015",
+          "title": "Favoriser la santé et le développement des enfants grâce à une alimentation attentive à leurs besoins : note thématique",
+          "organization": "Organisation mondiale de la Santé (OMS) et UNICEF",
+          "page": 5,
+          "source_url": "https://www.who.int/fr/publications/b/68406",
+          "distance": 0.24544233083724976
+        },
+        {
+          "chunk_id": "DOC011_CH00097",
+          "document_id": "DOC011",
+          "title": "Le petit guide de la diversification alimentaire : Pas à pas, votre enfant mange comme un grand",
+          "organization": "Santé publique France",
+          "page": 31,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/pas-a-pas-votre-enfant-mange-comme-un-grand",
+          "distance": 0.24713271856307983
+        },
+        {
+          "chunk_id": "DOC015_CH00013",
+          "document_id": "DOC015",
+          "title": "Favoriser la santé et le développement des enfants grâce à une alimentation attentive à leurs besoins : note thématique",
+          "organization": "Organisation mondiale de la Santé (OMS) et UNICEF",
+          "page": 2,
+          "source_url": "https://www.who.int/fr/publications/b/68406",
+          "distance": 0.2472461462020874
+        },
+        {
+          "chunk_id": "DOC020_CH00129",
+          "document_id": "DOC020",
+          "title": "Le guide Manger-Bouger pour les parents d’enfants de 4 à 11 ans",
+          "organization": "Santé publique France",
+          "page": 35,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/le-guide-manger-bouger-pour-les-parents-denfants-de-4-a-11-ans",
+          "distance": 0.25248515605926514
+        },
+        {
+          "chunk_id": "DOC004_CH00023",
+          "document_id": "DOC004",
+          "title": "Les recommandations alimentaires pour les 4-17 ans",
+          "organization": "Santé publique France (Manger Bouger)",
+          "page": -1,
+          "source_url": "https://www.mangerbouger.fr/manger-mieux/a-tout-age-et-a-chaque-etape-de-la-vie/enfants-et-adolescents-de-4-a-17-ans/les-recommandations-alimentaires-pour-les-4-17-ans",
+          "distance": 0.2595784664154053
+        },
+        {
+          "chunk_id": "DOC004_CH00029",
+          "document_id": "DOC004",
+          "title": "Les recommandations alimentaires pour les 4-17 ans",
+          "organization": "Santé publique France (Manger Bouger)",
+          "page": -1,
+          "source_url": "https://www.mangerbouger.fr/manger-mieux/a-tout-age-et-a-chaque-etape-de-la-vie/enfants-et-adolescents-de-4-a-17-ans/les-recommandations-alimentaires-pour-les-4-17-ans",
+          "distance": 0.2623259425163269
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q06",
+      "question": "À quelle fréquence est-il recommandé de consommer des légumes secs chez les enfants et adolescents ?",
+      "expected_document": "DOC004",
+      "retrieved_documents": [
+        "DOC020",
+        "DOC009",
+        "DOC014",
+        "DOC004",
+        "DOC011",
+        "DOC016"
+      ],
+      "expected_document_found": true,
+      "answer": "Selon les documents disponibles, il n'y a pas de recommandation spécifique sur la fréquence de consommation des légumes secs chez les enfants et adolescents. Cependant, il est recommandé de varier les farines et de diversifier l'alimentation, ce qui inclut les légumes secs. \n\nVoici les informations pertinentes tirées des documents :\n\n- Dans le guide Manger-Bouger pour les parents d'enfants de 4 à 11 ans (DOC020, page 12), il est mentionné que les légumes secs comme les lentilles, les haricots, les pois chiches, etc., sont recommandés de consommer au moins 2 fois par semaine.\n\n- Dans le guide Manger-Bouger pour les parents d'enfants de 4 à 11 ans (DOC020, page 24), il est mentionné que les légumes secs peuvent être consommés seuls en entrée, par exemple, en accompagnement d'autres aliments.\n\n- Dans le guide Manger-Bouger pour les parents d'enfants de 4 à 11 ans (DOC020, page 11), il est mentionné que les enfants de 4 à 11 ans ont tendance à rejeter les légumes, et il est recommandé de les associer aux produits céréaliers.\n\n- Dans le guide Manger-Bouger pour les parents d'enfants de 4 à 11 ans (DOC020, page 24), il est mentionné que prendre une entrée, comme une soupe, des crudités ou une petite salade composée, peut aider à augmenter la consommation de légumes chez l'enfant.\n\n- Dans le guide Manger-Bouger pour les parents d'enfants de 4 à 11 ans (DOC020, page 24), il est mentionné que les fruits et légumes à chaque repas peuvent être une bonne façon de varier l'alimentation et d'augmenter la consommation de légumes chez l'enfant.\n\nBien que ces documents ne fournissent pas de recommandation spécifique sur la fréquence de consommation des légumes secs chez les enfants et adolescents, ils soulignent l'importance de diversifier l'aliment",
+      "sources": [
+        {
+          "chunk_id": "DOC020_CH00030",
+          "document_id": "DOC020",
+          "title": "Le guide Manger-Bouger pour les parents d’enfants de 4 à 11 ans",
+          "organization": "Santé publique France",
+          "page": 11,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/le-guide-manger-bouger-pour-les-parents-denfants-de-4-a-11-ans",
+          "distance": 0.22765439748764038
+        },
+        {
+          "chunk_id": "DOC009_CH00022",
+          "document_id": "DOC009",
+          "title": "50 petites astuces pour manger mieux et bouger plus",
+          "organization": "Santé publique France",
+          "page": 12,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/50-petites-astuces-pour-manger-mieux-et-bouger-plus",
+          "distance": 0.270277738571167
+        },
+        {
+          "chunk_id": "DOC014_CH00085",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 9,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.2706640958786011
+        },
+        {
+          "chunk_id": "DOC020_CH00033",
+          "document_id": "DOC020",
+          "title": "Le guide Manger-Bouger pour les parents d’enfants de 4 à 11 ans",
+          "organization": "Santé publique France",
+          "page": 12,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/le-guide-manger-bouger-pour-les-parents-denfants-de-4-a-11-ans",
+          "distance": 0.27231448888778687
+        },
+        {
+          "chunk_id": "DOC020_CH00087",
+          "document_id": "DOC020",
+          "title": "Le guide Manger-Bouger pour les parents d’enfants de 4 à 11 ans",
+          "organization": "Santé publique France",
+          "page": 24,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/le-guide-manger-bouger-pour-les-parents-denfants-de-4-a-11-ans",
+          "distance": 0.28790706396102905
+        },
+        {
+          "chunk_id": "DOC004_CH00012",
+          "document_id": "DOC004",
+          "title": "Les recommandations alimentaires pour les 4-17 ans",
+          "organization": "Santé publique France (Manger Bouger)",
+          "page": -1,
+          "source_url": "https://www.mangerbouger.fr/manger-mieux/a-tout-age-et-a-chaque-etape-de-la-vie/enfants-et-adolescents-de-4-a-17-ans/les-recommandations-alimentaires-pour-les-4-17-ans",
+          "distance": 0.2907145023345947
+        },
+        {
+          "chunk_id": "DOC004_CH00007",
+          "document_id": "DOC004",
+          "title": "Les recommandations alimentaires pour les 4-17 ans",
+          "organization": "Santé publique France (Manger Bouger)",
+          "page": -1,
+          "source_url": "https://www.mangerbouger.fr/manger-mieux/a-tout-age-et-a-chaque-etape-de-la-vie/enfants-et-adolescents-de-4-a-17-ans/les-recommandations-alimentaires-pour-les-4-17-ans",
+          "distance": 0.30775564908981323
+        },
+        {
+          "chunk_id": "DOC011_CH00023",
+          "document_id": "DOC011",
+          "title": "Le petit guide de la diversification alimentaire : Pas à pas, votre enfant mange comme un grand",
+          "organization": "Santé publique France",
+          "page": 8,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/pas-a-pas-votre-enfant-mange-comme-un-grand",
+          "distance": 0.3104127049446106
+        },
+        {
+          "chunk_id": "DOC016_CH00139",
+          "document_id": "DOC016",
+          "title": "What are healthy diets? Joint statement by the Food and Agriculture Organization of the United Nations and the World Health Organization",
+          "organization": "FAO et Organisation mondiale de la Santé (OMS)",
+          "page": 20,
+          "source_url": "https://www.who.int/publications/b/76012",
+          "distance": 0.31289076805114746
+        },
+        {
+          "chunk_id": "DOC004_CH00010",
+          "document_id": "DOC004",
+          "title": "Les recommandations alimentaires pour les 4-17 ans",
+          "organization": "Santé publique France (Manger Bouger)",
+          "page": -1,
+          "source_url": "https://www.mangerbouger.fr/manger-mieux/a-tout-age-et-a-chaque-etape-de-la-vie/enfants-et-adolescents-de-4-a-17-ans/les-recommandations-alimentaires-pour-les-4-17-ans",
+          "distance": 0.32032132148742676
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q07",
+      "question": "Quels sont les quatre principes fondamentaux d'une alimentation saine selon l'OMS ?",
+      "expected_document": "DOC005",
+      "retrieved_documents": [
+        "DOC006",
+        "DOC017",
+        "DOC016",
+        "DOC014"
+      ],
+      "expected_document_found": false,
+      "answer": "Les quatre principes fondamentaux d'une alimentation saine selon l'OMS sont :\n\n1. **Apport nutritif adéquat** : \n   - Apport nutritif suffisant en quantité et en qualité (micronutriments, macronutriments, apport énergétique) pour couvrir les besoins en nutriments sans les excéder.\n\n2. **Santé des aliments** : \n   - Les aliments doivent être sains et sûrs. Les recommandations préfèrent les aliments contenant des sucres naturels aux aliments contenant des sucres libres.\n\n3. **Diversité alimentaire** : \n   - Une alimentation variée est essentielle pour assurer une nutrition complète et équilibrée. Il est recommandé de consommer une variété de fruits, de légumes, de céréales complètes, de protéines et de produits laitiers.\n\n4. **Quantité et fréquence des repas** : \n   - Il est important de consommer des quantités raisonnables de nourriture et de manger à des heures régulières pour maintenir un bon fonctionnement du système digestif et de l'humeur.\n\nCes principes sont basés sur les recommandations de l'OMS et sont applicables à tous les âges, y compris les enfants. Pour plus de détails sur ces principes, vous pouvez consulter le document [DOC006, page 12].",
+      "sources": [
+        {
+          "chunk_id": "DOC006_CH00077",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 12,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.2192610502243042
+        },
+        {
+          "chunk_id": "DOC017_CH00012",
+          "document_id": "DOC017",
+          "title": "Des systèmes alimentaires au service de la santé : résumé analytique",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": -1,
+          "source_url": "https://www.who.int/fr/publications/b/57631",
+          "distance": 0.2497323751449585
+        },
+        {
+          "chunk_id": "DOC017_CH00011",
+          "document_id": "DOC017",
+          "title": "Des systèmes alimentaires au service de la santé : résumé analytique",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": -1,
+          "source_url": "https://www.who.int/fr/publications/b/57631",
+          "distance": 0.25348860025405884
+        },
+        {
+          "chunk_id": "DOC017_CH00035",
+          "document_id": "DOC017",
+          "title": "Des systèmes alimentaires au service de la santé : résumé analytique",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": -1,
+          "source_url": "https://www.who.int/fr/publications/b/57631",
+          "distance": 0.2648070454597473
+        },
+        {
+          "chunk_id": "DOC016_CH00023",
+          "document_id": "DOC016",
+          "title": "What are healthy diets? Joint statement by the Food and Agriculture Organization of the United Nations and the World Health Organization",
+          "organization": "FAO et Organisation mondiale de la Santé (OMS)",
+          "page": 8,
+          "source_url": "https://www.who.int/publications/b/76012",
+          "distance": 0.2664986848831177
+        },
+        {
+          "chunk_id": "DOC006_CH00066",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 11,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.26781004667282104
+        },
+        {
+          "chunk_id": "DOC016_CH00077",
+          "document_id": "DOC016",
+          "title": "What are healthy diets? Joint statement by the Food and Agriculture Organization of the United Nations and the World Health Organization",
+          "organization": "FAO et Organisation mondiale de la Santé (OMS)",
+          "page": 15,
+          "source_url": "https://www.who.int/publications/b/76012",
+          "distance": 0.26798731088638306
+        },
+        {
+          "chunk_id": "DOC006_CH00205",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 25,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.2695939540863037
+        },
+        {
+          "chunk_id": "DOC014_CH00035",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 6,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.282181978225708
+        },
+        {
+          "chunk_id": "DOC014_CH00161",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 14,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.28460729122161865
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q08",
+      "question": "Quelle quantité minimale de fruits et légumes par jour est recommandée pour les personnes de plus de 10 ans par l'OMS ?",
+      "expected_document": "DOC005",
+      "retrieved_documents": [
+        "DOC014",
+        "DOC016",
+        "DOC005",
+        "DOC001",
+        "DOC007",
+        "DOC020"
+      ],
+      "expected_document_found": true,
+      "answer": "Pour les personnes de plus de 10 ans, l'OMS recommande une consommation minimale de 400 grammes de fruits et légumes par jour. Cette recommandation est basée sur les documents suivants :\n\n[DOC014, page 9]\n[DOC016, page 20]\n\nIl est important de noter que cette recommandation est relative à la consommation de fruits et légumes, et non à la consommation de fibres alimentaires. Pour les fibres alimentaires, l'OMS recommande une consommation minimale de 25 grammes par jour pour les adultes.\n\nVoici la liste des recommandations pour différents âges :\n\n- Pour les enfants de 6 à 9 ans : au moins 350 grammes de fruits et légumes par jour\n- Pour les enfants de 2 à 5 ans : au moins 250 grammes de fruits et légumes par jour\n- Pour les adultes : au moins 400 grammes de fruits et légumes par jour\n\nIl est important de noter que ces recommandations sont basées sur des données probantes issues des revues systématiques, indiquant que la consommation de fruits et légumes frais, cuits, congelés ou en conserve est bénéfique pour la santé.",
+      "sources": [
+        {
+          "chunk_id": "DOC014_CH00085",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 9,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.1572721004486084
+        },
+        {
+          "chunk_id": "DOC016_CH00139",
+          "document_id": "DOC016",
+          "title": "What are healthy diets? Joint statement by the Food and Agriculture Organization of the United Nations and the World Health Organization",
+          "organization": "FAO et Organisation mondiale de la Santé (OMS)",
+          "page": 20,
+          "source_url": "https://www.who.int/publications/b/76012",
+          "distance": 0.20157653093338013
+        },
+        {
+          "chunk_id": "DOC005_CH00014",
+          "document_id": "DOC005",
+          "title": "Alimentation saine",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": -1,
+          "source_url": "https://www.who.int/fr/news-room/fact-sheets/detail/healthy-diet",
+          "distance": 0.22459721565246582
+        },
+        {
+          "chunk_id": "DOC001_CH00296",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 33,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.23390710353851318
+        },
+        {
+          "chunk_id": "DOC001_CH00152",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 17,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.259967565536499
+        },
+        {
+          "chunk_id": "DOC016_CH00053",
+          "document_id": "DOC016",
+          "title": "What are healthy diets? Joint statement by the Food and Agriculture Organization of the United Nations and the World Health Organization",
+          "organization": "FAO et Organisation mondiale de la Santé (OMS)",
+          "page": 12,
+          "source_url": "https://www.who.int/publications/b/76012",
+          "distance": 0.26565712690353394
+        },
+        {
+          "chunk_id": "DOC007_CH00280",
+          "document_id": "DOC007",
+          "title": "Actualisation des repères alimentaires du PNNS pour les femmes enceintes ou allaitantes",
+          "organization": "ANSES",
+          "page": 25,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT2017SA0141.pdf",
+          "distance": 0.274112343788147
+        },
+        {
+          "chunk_id": "DOC020_CH00129",
+          "document_id": "DOC020",
+          "title": "Le guide Manger-Bouger pour les parents d’enfants de 4 à 11 ans",
+          "organization": "Santé publique France",
+          "page": 35,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/brochure/le-guide-manger-bouger-pour-les-parents-denfants-de-4-a-11-ans",
+          "distance": 0.2789573073387146
+        },
+        {
+          "chunk_id": "DOC001_CH00293",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 32,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.2810909152030945
+        },
+        {
+          "chunk_id": "DOC014_CH00143",
+          "document_id": "DOC014",
+          "title": "Apport en glucides chez l'adulte et l'enfant : résumé de la ligne directrice de l'OMS",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": 13,
+          "source_url": "https://www.who.int/fr/publications/b/70889",
+          "distance": 0.28287220001220703
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q09",
+      "question": "Quels travaux liés à la nutrition et à l'alimentation sont mentionnés dans le programme de travail 2024 de l'ANSES ?",
+      "expected_document": "DOC003",
+      "retrieved_documents": [
+        "DOC019",
+        "DOC003",
+        "DOC007",
+        "DOC001",
+        "DOC005",
+        "DOC006"
+      ],
+      "expected_document_found": true,
+      "answer": "Le programme de travail 2024 de l'ANSES ne mentionne pas de travaux spécifiques liés à la nutrition et à l'alimentation directement. Cependant, il indique que l'ANSES continuera et finalisera les travaux visant l'actualisation et la diffusion des recommandations nutritionnelles du PNNS pour divers groupes de population. Ces recommandations incluent les adultes, les enfants, les femmes enceintes ou allaitantes, et d'autres groupes spécifiques.\n\nVoici les travaux liés à la nutrition et à l'alimentation mentionnés dans le programme de travail 2024 de l'ANSES :\n\n1. Actualisation et diffusion des recommandations nutritionnelles du PNNS pour divers groupes de population.\n2. Saisir les agences d'expertises sur les sujets prioritaires.\n3. Saisir les agences d'expertises sur les sujets prioritaires (probablement en rapport avec l'actualisation et la diffusion des recommandations nutritionnelles).\n\nIl est important de noter que ces travaux visent à fournir des recommandations pour divers groupes de population, y compris les adultes, mais ne mentionnent pas de travaux spécifiques liés à la nutrition et à l'alimentation pour les adultes en particulier.",
+      "sources": [
+        {
+          "chunk_id": "DOC019_CH00568",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 58,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.2634640336036682
+        },
+        {
+          "chunk_id": "DOC019_CH00963",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 105,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.28481632471084595
+        },
+        {
+          "chunk_id": "DOC003_CH00976",
+          "document_id": "DOC003",
+          "title": "Programme de travail 2024",
+          "organization": "ANSES",
+          "page": 101,
+          "source_url": "https://www.anses.fr/fr/system/files/Programme-de-travail-Anses-2024.pdf",
+          "distance": 0.28773146867752075
+        },
+        {
+          "chunk_id": "DOC019_CH01061",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 115,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.2893357276916504
+        },
+        {
+          "chunk_id": "DOC007_CH00366",
+          "document_id": "DOC007",
+          "title": "Actualisation des repères alimentaires du PNNS pour les femmes enceintes ou allaitantes",
+          "organization": "ANSES",
+          "page": 33,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT2017SA0141.pdf",
+          "distance": 0.2925637364387512
+        },
+        {
+          "chunk_id": "DOC003_CH00862",
+          "document_id": "DOC003",
+          "title": "Programme de travail 2024",
+          "organization": "ANSES",
+          "page": 87,
+          "source_url": "https://www.anses.fr/fr/system/files/Programme-de-travail-Anses-2024.pdf",
+          "distance": 0.3014112710952759
+        },
+        {
+          "chunk_id": "DOC001_CH00001",
+          "document_id": "DOC001",
+          "title": "Recommandations relatives à l'alimentation, à l'activité physique et à la sédentarité pour les adultes",
+          "organization": "Santé publique France",
+          "page": 1,
+          "source_url": "https://www.santepubliquefrance.fr/nutrition-et-activite-physique/rapportsynthese/recommandations-relatives-a-lalimentation-a-lactivite-physique-et-a-la-sedentarite-pour-les-adultes",
+          "distance": 0.3032844662666321
+        },
+        {
+          "chunk_id": "DOC003_CH01024",
+          "document_id": "DOC003",
+          "title": "Programme de travail 2024",
+          "organization": "ANSES",
+          "page": 104,
+          "source_url": "https://www.anses.fr/fr/system/files/Programme-de-travail-Anses-2024.pdf",
+          "distance": 0.3074500560760498
+        },
+        {
+          "chunk_id": "DOC005_CH00074",
+          "document_id": "DOC005",
+          "title": "Alimentation saine",
+          "organization": "Organisation mondiale de la Santé (OMS)",
+          "page": -1,
+          "source_url": "https://www.who.int/fr/news-room/fact-sheets/detail/healthy-diet",
+          "distance": 0.3095446228981018
+        },
+        {
+          "chunk_id": "DOC006_CH00072",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 12,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.3173927664756775
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "id": "Q10",
+      "question": "Quel rôle joue l'évaluation des risques sanitaires dans les activités de l'ANSES liées à l'alimentation ?",
+      "expected_document": "DOC003",
+      "retrieved_documents": [
+        "DOC006",
+        "DOC003",
+        "DOC019",
+        "DOC016",
+        "DOC007"
+      ],
+      "expected_document_found": true,
+      "answer": "L'évaluation des risques sanitaires joue un rôle crucial dans les activités de l'ANSES liées à l'alimentation. Voici les détails sur ce rôle, basés sur le contexte fourni :\n\n1. Évaluation des expositions alimentaires chroniques :\n   - L'ANSES évalue les expositions alimentaires chroniques de la population à un grand nombre de substances.\n   - Cette évaluation permet de mener à bien les évaluations de risques sanitaires.\n\n2. Évaluation des contaminants :\n   - Le travail consiste à évaluer le risque vis-à-vis des contaminants apportés par l'alimentation.\n   - Cette évaluation fait partie du processus d'élaboration des recommandations.\n\n3. Évaluation des apports en nutriments :\n   - La Direction de l'évaluation des risques (DER) est responsable de l'évaluation des risques liés à la nutrition.\n   - Cette évaluation est menée sous la direction de Mme Irène MARGARITIS, détachée de l'Université Nice Sophia-Antipolis.\n   - La coordination scientifique est assurée par Mme Claire BLADIER, Chef de projet scientifique.\n\n4. Évaluation des apports en nutriments :\n   - L'ANSES évalue les apports en nutriments, en tenant compte des apports supérieurs à la limite supérieure.\n\n5. Évaluation des apports en nutriments pour les femmes enceintes ou allaitantes :\n   - L'ANSES évalue également les apports en nutriments pour les femmes enceintes ou allaitantes, en collaboration avec l'ANSES pour les aspects liés à la nutrition.\n\n6. Évaluation des apports en nutriments pour les enfants :\n   - L'ANSES évalue les apports en nutriments pour les enfants, en collaboration avec l'ANSES pour les aspects liés à la nutrition.\n\n7. Évaluation des apports en nutriments pour les personnes âgées :\n   - L'ANSES évalue également les apports en nutriments pour les personnes âgées, en collaboration avec l'ANSES pour les aspects liés à la nutrition.\n\n8. Évaluation des apports en nutriments pour les personnes âgées et les personnes en",
+      "sources": [
+        {
+          "chunk_id": "DOC006_CH00085",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 13,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.20564424991607666
+        },
+        {
+          "chunk_id": "DOC006_CH00086",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 13,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.22370010614395142
+        },
+        {
+          "chunk_id": "DOC003_CH00068",
+          "document_id": "DOC003",
+          "title": "Programme de travail 2024",
+          "organization": "ANSES",
+          "page": 9,
+          "source_url": "https://www.anses.fr/fr/system/files/Programme-de-travail-Anses-2024.pdf",
+          "distance": 0.22473812103271484
+        },
+        {
+          "chunk_id": "DOC003_CH01020",
+          "document_id": "DOC003",
+          "title": "Programme de travail 2024",
+          "organization": "ANSES",
+          "page": 104,
+          "source_url": "https://www.anses.fr/fr/system/files/Programme-de-travail-Anses-2024.pdf",
+          "distance": 0.2284984588623047
+        },
+        {
+          "chunk_id": "DOC019_CH01491",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 157,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.22881293296813965
+        },
+        {
+          "chunk_id": "DOC019_CH02128",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 228,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.234832763671875
+        },
+        {
+          "chunk_id": "DOC019_CH00111",
+          "document_id": "DOC019",
+          "title": "Actualisation des rep?res du PNNS : r?vision des rep?res de consommations alimentaires",
+          "organization": "Agence nationale de s?curit? sanitaire de l?alimentation, de l?environnement et du travail (ANSES)",
+          "page": 15,
+          "source_url": "https://www.anses.fr/sites/default/files/NUT2012SA0103Ra-1.pdf",
+          "distance": 0.235162615776062
+        },
+        {
+          "chunk_id": "DOC016_CH00029",
+          "document_id": "DOC016",
+          "title": "What are healthy diets? Joint statement by the Food and Agriculture Organization of the United Nations and the World Health Organization",
+          "organization": "FAO et Organisation mondiale de la Santé (OMS)",
+          "page": 9,
+          "source_url": "https://www.who.int/publications/b/76012",
+          "distance": 0.2380058765411377
+        },
+        {
+          "chunk_id": "DOC006_CH00133",
+          "document_id": "DOC006",
+          "title": "Orientations pour le suivi mondial d'une alimentation saine",
+          "organization": "OMS, FAO et UNICEF",
+          "page": 18,
+          "source_url": "https://www.who.int/fr/publications/i/item/9789240094383",
+          "distance": 0.23943203687667847
+        },
+        {
+          "chunk_id": "DOC007_CH00519",
+          "document_id": "DOC007",
+          "title": "Actualisation des repères alimentaires du PNNS pour les femmes enceintes ou allaitantes",
+          "organization": "ANSES",
+          "page": 46,
+          "source_url": "https://www.anses.fr/fr/system/files/NUT2017SA0141.pdf",
+          "distance": 0.24754762649536133
+        }
+      ],
+      "status": "success"
+    }
+  ]
+}

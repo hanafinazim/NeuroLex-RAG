@@ -18,3 +18,14 @@ venv/
 .DS_Store
 Thumbs.db
 data/raw/html/*_files/
+
+# Données générées par le pipeline RAG
+data/chroma/
+data/processed/chunks*.jsonl
+data/processed/vectors*.npy
+
+# Page Swagger téléchargée automatiquement
+data/raw/html/NeuroLex-RAG API - Swagger UI.html
+
+# Sauvegardes locales
+api/main_backup.py
