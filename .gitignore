@@ -29,3 +29,7 @@ data/raw/html/NeuroLex-RAG API - Swagger UI.html
 
 # Sauvegardes locales
 api/main_backup.py
+
+# Rapports temporaires de traitement
+data/processed/controle_chunks.txt
+data/processed/encoding_report.txt
