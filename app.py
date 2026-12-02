@@ -7,19 +7,47 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
-
 # ============================================================
 # CONFIGURATION
 # ============================================================
 
 ROOT = Path(__file__).resolve().parent
 API_URL = "http://127.0.0.1:8000"
+METADATA_PATH = ROOT / "data" / "metadata.json"
+CHUNKS_PATH = ROOT / "data" / "processed" / "chunks_400.jsonl"
 
 st.set_page_config(
     page_title="NeuroLex-RAG",
     page_icon="🧠",
     layout="wide"
 )
+
+
+# ============================================================
+# CHARGEMENT DES DONNEES
+# ============================================================
+
+@st.cache_data
+def load_metadata():
+    with METADATA_PATH.open("r", encoding="utf-8") as file:
+        documents = json.load(file)
+
+    if isinstance(documents, dict):
+        documents = documents.get("documents", [])
+
+    return pd.DataFrame(documents)
+
+
+@st.cache_data
+def load_chunks():
+    if not CHUNKS_PATH.exists():
+        return pd.DataFrame()
+
+    return pd.read_json(
+        CHUNKS_PATH,
+        lines=True,
+        encoding="utf-8"
+    )
 
 
 # ============================================================
@@ -41,7 +69,11 @@ with st.sidebar:
 
     page = st.radio(
         "Choisir une page",
-        ["💬 Chatbot", "📊 Statistiques"]
+        [
+            "💬 Chatbot",
+            "📊 Statistiques",
+            "📈 Analyse"
+        ]
     )
 
     st.divider()
@@ -51,6 +83,7 @@ with st.sidebar:
     st.write("• ChromaDB")
     st.write("• Sentence Transformers")
     st.write("• Ollama / Qwen 2.5:3B")
+    st.write("• Streamlit / Plotly")
 
 
 # ============================================================
@@ -69,7 +102,6 @@ if page == "💬 Chatbot":
     if "messages" not in st.session_state:
         st.session_state.messages = []
 
-    # Affichage de l'historique
     for message in st.session_state.messages:
 
         with st.chat_message(message["role"]):
@@ -119,7 +151,6 @@ if page == "💬 Chatbot":
                                     f"[Consulter le document]({source_url})"
                                 )
 
-    # Zone de saisie
     question = st.chat_input(
         "Posez votre question sur la nutrition..."
     )
@@ -141,8 +172,6 @@ if page == "💬 Chatbot":
             ):
 
                 try:
-
-                    # Récupération de 10 passages au lieu de 5
                     response = requests.post(
                         f"{API_URL}/chat",
                         json={
@@ -164,9 +193,7 @@ if page == "💬 Chatbot":
 
                     st.markdown(answer)
 
-                    # Affichage des sources
                     if sources:
-
                         st.markdown("**Sources documentaires**")
 
                         for source in sources:
@@ -217,32 +244,26 @@ if page == "💬 Chatbot":
                     })
 
                 except requests.exceptions.Timeout:
-
                     st.error(
                         "Le serveur met trop de temps à répondre. "
                         "Veuillez réessayer."
                     )
 
                 except requests.exceptions.ConnectionError:
-
                     st.error(
                         "Impossible de contacter FastAPI. "
                         "Vérifiez que le serveur est démarré."
                     )
 
                 except requests.RequestException as error:
-
                     st.error(
                         f"Erreur lors de la communication avec l'API : {error}"
                     )
 
                 except Exception as error:
-
                     st.error(f"Erreur inattendue : {error}")
 
-    # Effacer la conversation
     if st.button("Effacer la conversation"):
-
         st.session_state.messages = []
         st.rerun()
 
@@ -256,8 +277,6 @@ elif page == "📊 Statistiques":
     st.header("Statistiques du corpus documentaire")
 
     try:
-
-        # Récupération des statistiques de l'API
         response = requests.get(
             f"{API_URL}/stats",
             timeout=10
@@ -266,30 +285,12 @@ elif page == "📊 Statistiques":
         response.raise_for_status()
         stats = response.json()
 
-        # Chargement des métadonnées
-        metadata_path = ROOT / "data" / "metadata.json"
+        df = load_metadata()
 
-        with metadata_path.open("r", encoding="utf-8") as file:
-            documents = json.load(file)
-
-        if isinstance(documents, dict):
-            documents = documents.get("documents", [])
-
-        df = pd.DataFrame(documents)
-
-        # Indicateurs principaux
         col1, col2, col3 = st.columns(3)
 
-        col1.metric(
-            "Documents",
-            len(df)
-        )
-
-        col2.metric(
-            "Chunks indexés",
-            stats["total_chunks"]
-        )
-
+        col1.metric("Documents", len(df))
+        col2.metric("Chunks indexés", stats["total_chunks"])
         col3.metric(
             "Dimensions des vecteurs",
             stats["embedding_dimensions"]
@@ -297,7 +298,6 @@ elif page == "📊 Statistiques":
 
         st.divider()
 
-        # Graphiques
         if not df.empty:
 
             category_col = next(
@@ -320,11 +320,9 @@ elif page == "📊 Statistiques":
 
             left, right = st.columns(2)
 
-            # Documents par catégorie
             if category_col:
 
                 with left:
-
                     st.subheader("Documents par catégorie")
 
                     counts = (
@@ -339,21 +337,16 @@ elif page == "📊 Statistiques":
                         hole=0.4
                     )
 
-                    fig.update_layout(
-                        height=450,
-                        legend_title="Catégories"
-                    )
+                    fig.update_layout(height=450)
 
                     st.plotly_chart(
                         fig,
                         use_container_width=True
                     )
 
-            # Documents par format
             if format_col:
 
                 with right:
-
                     st.subheader("Documents par format")
 
                     counts = (
@@ -379,7 +372,6 @@ elif page == "📊 Statistiques":
                         use_container_width=True
                     )
 
-            # Inventaire documentaire
             st.subheader("Inventaire documentaire")
 
             st.dataframe(
@@ -388,12 +380,10 @@ elif page == "📊 Statistiques":
             )
 
         else:
-
             st.warning(
                 "Aucun document trouvé dans les métadonnées."
             )
 
-        # Configuration technique
         st.divider()
 
         st.subheader("Configuration technique")
@@ -414,17 +404,184 @@ elif page == "📊 Statistiques":
         )
 
     except requests.RequestException as error:
-
-        st.error(
-            f"Impossible de contacter l'API : {error}"
-        )
-
-        st.info(
-            "Vérifiez que FastAPI est démarré."
-        )
+        st.error(f"Impossible de contacter l'API : {error}")
+        st.info("Vérifiez que FastAPI est démarré.")
 
     except Exception as error:
-
         st.error(
             f"Impossible de charger les statistiques : {error}"
         )
+
+
+# ============================================================
+# PAGE ANALYSE
+# ============================================================
+
+elif page == "📈 Analyse":
+
+    st.header("Analyse du corpus documentaire")
+
+    st.write(
+        "Cette page permet d'explorer la composition du corpus "
+        "et la répartition des passages indexés."
+    )
+
+    try:
+        documents = load_metadata()
+        chunks = load_chunks()
+
+        if documents.empty:
+            st.warning("Aucun document disponible.")
+            st.stop()
+
+        if chunks.empty:
+            st.warning(
+                "Le fichier chunks_400.jsonl est introuvable ou vide."
+            )
+            st.stop()
+
+        st.subheader("1. Répartition des documents par format")
+
+        if "format" in documents.columns:
+
+            format_counts = (
+                documents["format"]
+                .fillna("Non renseigné")
+                .value_counts()
+                .reset_index()
+            )
+
+            format_counts.columns = ["Format", "Nombre de documents"]
+
+            fig_format = px.pie(
+                format_counts,
+                names="Format",
+                values="Nombre de documents",
+                hole=0.45,
+                title="Répartition PDF / HTML"
+            )
+
+            st.plotly_chart(
+                fig_format,
+                use_container_width=True
+            )
+
+        st.divider()
+
+        st.subheader("2. Répartition des documents par organisme")
+
+        if "organization" in documents.columns:
+
+            organization_counts = (
+                documents["organization"]
+                .fillna("Non renseigné")
+                .value_counts()
+                .reset_index()
+            )
+
+            organization_counts.columns = [
+                "Organisme",
+                "Nombre de documents"
+            ]
+
+            fig_org = px.bar(
+                organization_counts,
+                x="Organisme",
+                y="Nombre de documents",
+                color="Organisme",
+                text="Nombre de documents",
+                title="Documents par organisme source"
+            )
+
+            fig_org.update_layout(
+                height=450,
+                showlegend=False
+            )
+
+            st.plotly_chart(
+                fig_org,
+                use_container_width=True
+            )
+
+        st.divider()
+
+        st.subheader("3. Nombre de chunks par document")
+
+        if "document_id" in chunks.columns:
+
+            chunk_counts = (
+                chunks.groupby("document_id")
+                .size()
+                .reset_index(name="Nombre de chunks")
+            )
+
+            if "id" in documents.columns:
+                chunk_counts = chunk_counts.merge(
+                    documents[["id", "title"]],
+                    left_on="document_id",
+                    right_on="id",
+                    how="left"
+                )
+
+                chunk_counts["Document"] = (
+                    chunk_counts["document_id"]
+                    + " — "
+                    + chunk_counts["title"].fillna("")
+                )
+
+            else:
+                chunk_counts["Document"] = chunk_counts["document_id"]
+
+            chunk_counts = chunk_counts.sort_values(
+                "Nombre de chunks",
+                ascending=False
+            )
+
+            fig_chunks = px.bar(
+                chunk_counts,
+                x="Document",
+                y="Nombre de chunks",
+                text="Nombre de chunks",
+                title="Volume de passages par document"
+            )
+
+            fig_chunks.update_layout(
+                height=550,
+                xaxis_tickangle=-45
+            )
+
+            st.plotly_chart(
+                fig_chunks,
+                use_container_width=True
+            )
+
+        st.divider()
+
+        st.subheader("Indicateurs de l'analyse")
+
+        col1, col2, col3 = st.columns(3)
+
+        col1.metric(
+            "Documents analysés",
+            len(documents)
+        )
+
+        col2.metric(
+            "Chunks analysés",
+            len(chunks)
+        )
+
+        col3.metric(
+            "Organismes sources",
+            documents["organization"].nunique()
+            if "organization" in documents.columns
+            else "Non disponible"
+        )
+
+        st.caption(
+            "Les graphiques sont générés à partir des métadonnées "
+            "et du fichier de chunks du corpus."
+        )
+
+    except Exception as error:
+        st.error(f"Erreur pendant l'analyse du corpus : {error}")
